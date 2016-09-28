@@ -1,5 +1,5 @@
 #Survival
-The safest navigation app on the market! =)
+A Navigation App
 
 ##Vision Statement
 
@@ -10,7 +10,8 @@ The pedestrian shall have a map view and be able to view a given area with an ov
 * The shades of green and red on the pedestrian map view will represent the density of crime: darker shades of red signify presence of crime in high density, lighter shades of red signify  presence of crime in low density. Lighter shades of green signify low crime density while darker shades of green signify very safe - low or non-existent crime areas. 
 based on their crime density. 
 
-The pedestrian will have the ability to route between two locations
+Routing Features | Map View 
+* The pedestrian can input their current address or use the iOS ‘Current Location’ feature to find their current location
 
 The pedestrian (user) shall have a settings view. 
 * This settings view will allow a user to modify 
