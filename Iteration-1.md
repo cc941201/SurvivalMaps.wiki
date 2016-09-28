@@ -41,8 +41,8 @@ Mobile Web platform
 ##UML Class Design
 
 ##Use Cases
-###User uses Navigation
-0. User launches app.
+###User Uses Navigation
+0. User launches app and switch to Safe Navigation tab.
 0. App gets user's current orientation via GPS data, and project it into the FROM blank as the user's default choice of orientation.
 0. User's either confirm's the app's automatic choice of orientation or re-enter choice.
 0. User confirms choice of Navigation.
@@ -59,8 +59,7 @@ Mobile Web platform
 0. Upon arrival of the destination, app ends navigation and generates voice notification. App stores data into database.
 
 ###User Views Crime Heat Map
-0. User launches app.
-0. User select HeatMap view mode.
+0. User launches app and select Crime Heat Map tab.
 0. App gets user's current location via GPS and project it into the LOCATION blank of the Crime Map screen as user's default choice of location.
 0. User either confirms the app's default choice of current location or choose to view the crime map at another location.
 0. User choose preference for crime data to view. Such preference options include radius of view, type of crime, and time of occurrence, supporting accuracy ranging from hour to year.
@@ -69,8 +68,7 @@ Mobile Web platform
 0. User can further choose to display statistical graphs based on selected preference of display. When viewing such graphs, user can choose to change the parameters set before, including type, radius and time of crime.
 
 ###User Views Crime List
-0. User launches app.
-0. User select CrimeList view mode.
+0. User launches app and Crime List tab.
 0. App gets user's current location via GPS and project it into the LOCATION blank of the Crime Map screen as user's default choice of location.
 0. User either confirms the app's default choice of current location or choose to view the crime map at another location.
 0. User choose preference for crime data to view. Such preference options include radius of view, type of crime, and time of occurrence, supporting accuracy ranging from hour to year.
@@ -78,13 +76,17 @@ Mobile Web platform
 0. App processes retrieved crime data records and arranges them into a listed form before displaying them on screen.
 0. User can further choose to display statistical graphs based on selected preference of display. When viewing such graphs, user can choose to change parameters that was set before, including type, radius and time of crime.
 
-###User Uses SurvivalAlert
-0. User launches app and turns on SurvivalAlert.
+###User Uses Survival Alert
+0. User launches app and switch to Survival Alert tab.
 0. App get user's current location via GPS as the default value for the LOCATION blank of the SurvivalAlert Map UI.
 0. User either confirms default location so that the app applies to monitor crime alerts nearby or enters another location to monitor.
 0. User configures settings, which all have preset values. Setting options about crimes to alert include types of crime, radius of alert, recentness of crime record. Aside from these general display settings, user can also change Alert settings.  
 0. App processes user's input and configurations, and generates display of Crime Heat Map.
-0. User can choose to turn on/off background Alert notifications, change Alert ringtones etc. User can also configure Alert notification rules so that the app only generates background notification when the records that matches user's radius, recentness and type settings exceeds a certain amount. User can further set different values for different alert types. For example, when count of crime records retrieved exceeds a lower value, the app only generates on-screen background notifications. But when count of crime records found exceeds a higher and thus more urgent value, the app generates background notification with alarm ringtone.
+0. App starts to trace user's movement and retrieves refreshed crime data records based on the change of user's location.
+0. User can choose to turn on/off background Alert notifications, change Alert ringtones etc. 
+0. User can use app's default settings regarding the rules of notification generation.
+0. User can also configure Alert notification rules so that the app only generates background notification when the records that matches user's radius, recentness and type settings exceeds a certain amount. User can further set different values for different alert urgencies. For example, when count of crime records retrieved exceeds a lower value, the app only generates on-screen background notifications. But when count of crime records found exceeds a higher and thus more urgent value, the app generates background notification with alarm ringtone.
+0. When the count of alerts is between the lower urgency value and higher urgency value, User can also choose to change the Survival Alert notification rules so that the app generates Alerts based on frequency or time periods. User gets periodical on-screen notifications based on user's preference when the app is running at background.
 
 ###User Views Crime List | To be Edited 
 0. User brings up list view
