@@ -78,6 +78,14 @@ Mobile Web platform
 0. App processes retrieved crime data records and arranges them into a listed form before displaying them on screen.
 0. User can further choose to display statistical graphs based on selected preference of display. When viewing such graphs, user can choose to change parameters that was set before, including type, radius and time of crime.
 
+###User Uses SurvivalAlert
+0. User launches app and turns on SurvivalAlert.
+0. App get user's current location via GPS as the default value for the LOCATION blank of the SurvivalAlert Map UI.
+0. User either confirms default location so that the app applies to monitor crime alerts nearby or enters another location to monitor.
+0. User configures settings, which all have preset values. Setting options about crimes to alert include types of crime, radius of alert, recentness of crime record. Aside from these general display settings, user can also change Alert settings.  
+0. App processes user's input and configurations, and generates display of Crime Heat Map.
+0. User can choose to turn on/off background Alert notifications, change Alert ringtones etc. User can also configure Alert notification rules so that the app only generates background notification when the records that matches user's radius, recentness and type settings exceeds a certain amount. User can further set different values for different alert types. For example, when count of crime records retrieved exceeds a lower value, the app only generates on-screen background notifications. But when count of crime records found exceeds a higher and thus more urgent value, the app generates background notification with alarm ringtone.
+
 ###User Views Crime List | To be Edited 
 0. User brings up list view
 0. User uses filters to specify radius, recentness, time of day, etc
