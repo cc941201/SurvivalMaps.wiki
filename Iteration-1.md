@@ -80,7 +80,7 @@ Mobile Web platform
 0. User launches app and open General Settings.
 0. User go to setting item Survival Pal.
 0. User input information of emergency contact person and save the information. App generates pop-up awaiting user's choice regarding whether to inform by text the added contact person of the newly-established fellowship.
-0. User can change settings to allow app send automatic text notifications to Survival Pal under given circumstances, which includes user get high urgency Survival Alert notifications.
+0. User can change settings to allow app send automatic text notifications to Survival Pal under given circumstances, which includes user getting high urgency Survival Alert notifications.
 0. User can input more than one Survival Pal, and configure user's priority of contact among all the individuals.
 0. App saves contact information into database.
 
