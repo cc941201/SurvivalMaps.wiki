@@ -65,6 +65,7 @@ Mobile Web platform
 0. User choose preference for crime data to view. Such preference options include radius of view, type of crime, and time of occurrence, supporting accuracy ranging from hour to year.
 0. App receives user's inputs about location, time and distance, and retrieves data with such input from the database.
 0. App processes retrieved crime data records and convert them into on-screen graphical representation.
+0. User can further choose to display statistical graphs based on selected preference of display. When viewing such graphs, user can choose to change the parameters set before, including type, radius and time of crime.
 
 ###User Views Crime List
 0. User launches app.
@@ -74,12 +75,13 @@ Mobile Web platform
 0. User choose preference for crime data to view. Such preference options include radius of view, type of crime, and time of occurrence, supporting accuracy ranging from hour to year.
 0. App receives user's inputs about location, time and distance, and retrieves data with such input from the database.
 0. App processes retrieved crime data records and arranges them into a listed form before displaying them on screen.
+0. User can further choose to display statistical graphs based on selected preference of display. When viewing such graphs, user can choose to change parameters that was set before, including type, radius and time of crime.
 
-_###User Views Crime List_
-_0. User brings up list view_
-_0. User uses filters to specify radius, recentness, time of day, etc_
-_0. User reads list_
-_0. User views statistical graph by crime type, time, etc_
+###User Views Crime List
+0. User brings up list view
+0. User uses filters to specify radius, recentness, time of day, etc
+0. User reads list
+0. User views statistical graph by crime type, time, etc
 
 ##Architecture
 
