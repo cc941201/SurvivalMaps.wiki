@@ -41,7 +41,7 @@ Mobile Web platform
 ##UML Class Design
 
 ##Use Cases
-###Navigation
+###User uses Navigation
 0. User launches app.
 0. App gets user's current orientation via GPS data, and project it into the FROM blank as the user's default choice of orientation.
 0. User's either confirm's the app's automatic choice of orientation or re-enter choice.
