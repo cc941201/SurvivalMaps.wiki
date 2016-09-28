@@ -57,18 +57,29 @@ Mobile Web platform
 0. When close enough to the selected destination, app generates voice and visual notification on screen to inform the user and meanwhile generates a pop-up awaiting the user's feedback of the navigation process.
 0. Upon arrival of the destination, app ends navigation and generates voice notification. App stores data into database.
 
-###Crime Heat Map
+###User Views Crime Heat Map
 0. User launches app.
+0. User select HeatMap view mode.
 0. App gets user's current location via GPS and project it into the LOCATION blank of the Crime Map screen as user's default choice of location.
 0. User either confirms the app's default choice of current location or choose to view the crime map at another location.
-0. User's chooses prefered time period for the crime map data intended to see.
-0. App receives user's inputs about location and time, and retrieves data with such input from the database.
+0. User choose preference for crime data to view. Such preference options include radius of view, type of crime, and time of occurrence, supporting accuracy ranging from hour to year.
+0. App receives user's inputs about location, time and distance, and retrieves data with such input from the database.
+0. App processes retrieved crime data records and convert them into on-screen graphical representation.
 
-###Crime List
-0. User brings up list view
-0. User uses filters to specify radius, recentness, time of day, etc
-0. User reads list
-0. User views statistical graph by crime type, time, etc
+###User Views Crime List
+0. User launches app.
+0. User select CrimeList view mode.
+0. App gets user's current location via GPS and project it into the LOCATION blank of the Crime Map screen as user's default choice of location.
+0. User either confirms the app's default choice of current location or choose to view the crime map at another location.
+0. User choose preference for crime data to view. Such preference options include radius of view, type of crime, and time of occurrence, supporting accuracy ranging from hour to year.
+0. App receives user's inputs about location, time and distance, and retrieves data with such input from the database.
+0. App processes retrieved crime data records and arranges them into a listed form before displaying them on screen.
+
+
+_0. User brings up list view_
+_0. User uses filters to specify radius, recentness, time of day, etc_
+_0. User reads list_
+_0. User views statistical graph by crime type, time, etc_
 
 ##Architecture
 
