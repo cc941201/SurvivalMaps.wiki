@@ -75,7 +75,7 @@ Mobile Web platform
 0. App receives user's inputs about location, time and distance, and retrieves data with such input from the database.
 0. App processes retrieved crime data records and arranges them into a listed form before displaying them on screen.
 
-
+_###User Views Crime List_
 _0. User brings up list view_
 _0. User uses filters to specify radius, recentness, time of day, etc_
 _0. User reads list_
