@@ -1,8 +1,9 @@
 #Survival
+The safest navigation app on the market! =)
 
 ##Vision Statement
 
-##Feature List IN PROGRESS
+##Feature List (IN PROGRESS)
 The pedestrian shall have a map view and be able to view a given area with an overlay of crime density in each area. 
 * Pedestrian map view will depict crime events depicted by dots.
 * Pedestrian map view will color-code map in shades of red and green for high crime density area.
