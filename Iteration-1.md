@@ -39,38 +39,29 @@ Mobile Web platform
 
 ##UML Class Design
 
-## Use Cases
+##Use Cases
+###User uses Navigation
+0. User launches app.
+0. App gets user's current orientation via GPS data, and project it into the FROM blank as the user's default choice of orientation.
+0. User's either confirm's the app's automatic choice of orientation or re-enter choice.
+0. User confirms choice of Navigation.
+0. User selects destination in the TO blank and confirms choice.
+0. User selects scheduled time period or time point for the navigation.
+0. App generates suggested routes, under categories including Safest Route and Quickes Route based on user's inputs of orientation, destination and scheduled time.
+0. User selects one preferred route amongst the suggested routes.
+0. App confirms user's settings and choice of the current navigation and starts carry out the navigation. 
+0. App generates live voice instructions and estimated arriving time.
+0. If user choose to end navigation before destination, app ends navigation and concurrent feed. App stores data about this navigation into database.
+0. If user deviates from the selected route, app generates voice notification and starts immediately recalculating new route from current location, with all other user's preferences unchanged.
+0. When close enough to the selected destination, app generates voice and visual notification on screen to inform the user and meanwhile generates a pop-up awaiting the user's feedback of the navigation process.
+0. Upon arrival of the destination, app ends navigation and generates voice notification. App stores data into database.
 
-
-
-
-
-
-User uses Navigation:
-
-User launches app.
-App gets user's current orientation via GPS data, and project it into the FROM blank as the user's default choice of orientation.
-User's either confirm's the app's automatic choice of orientation or re-enter choice.
-User confirms choice of Navigation.
-User selects destination in the TO blank and confirms choice.
-User selects scheduled time period or time point for the navigation.
-App generates suggested routes, under categories including Safest Route and Quickes Route based on user's inputs of orientation, destination and scheduled time.
-User selects one preferred route amongst the suggested routes.
-App confirms user's settings and choice of the current navigation and starts carry out the navigation. 
-App generates live voice instructions and estimated arriving time.
-If user choose to end navigation before destination, app ends navigation and concurrent feed. App stores data about this navigation into database.
-If user deviates from the selected route, app generates voice notification and starts immediately recalculating new route from current location, with all other user's preferences unchanged.
-When close enough to the selected destination, app generates voice and visual notification on screen to inform the user and meanwhile generates a pop-up awaiting the user's feedback of the navigation process.
-Uppon arrival of the destination, app ends navigation and generates voice notification. App stores data into database.
-
-
-User views Crime Map:
-
-User launches app.
-App gets user's current location via GPS and project it into the LOCATION blank of the Crime Map screen as user's default choice of location.
-User either confirms the app's default choice of current location or choose to view the crime map at another location.
-User's chooses prefered time period for the crime map data intended to see.
-App receives user's inputs about location and time, and retrieves data with such input from the database.
+###User views Crime Map
+0. User launches app.
+0. App gets user's current location via GPS and project it into the LOCATION blank of the Crime Map screen as user's default choice of location.
+0. User either confirms the app's default choice of current location or choose to view the crime map at another location.
+0. User's chooses prefered time period for the crime map data intended to see.
+0. App receives user's inputs about location and time, and retrieves data with such input from the database.
 
 ##Architecture
 
