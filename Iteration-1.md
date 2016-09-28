@@ -77,7 +77,7 @@ Mobile Web platform
 0. App processes retrieved crime data records and arranges them into a listed form before displaying them on screen.
 0. User can further choose to display statistical graphs based on selected preference of display. When viewing such graphs, user can choose to change parameters that was set before, including type, radius and time of crime.
 
-###User Views Crime List
+###User Views Crime List | To be Edited 
 0. User brings up list view
 0. User uses filters to specify radius, recentness, time of day, etc
 0. User reads list
