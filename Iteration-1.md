@@ -40,7 +40,7 @@ Mobile Web platform
 ##UML Class Design
 
 ##Use Cases
-###User uses Navigation
+###Navigation
 0. User launches app.
 0. App gets user's current orientation via GPS data, and project it into the FROM blank as the user's default choice of orientation.
 0. User's either confirm's the app's automatic choice of orientation or re-enter choice.
@@ -56,12 +56,18 @@ Mobile Web platform
 0. When close enough to the selected destination, app generates voice and visual notification on screen to inform the user and meanwhile generates a pop-up awaiting the user's feedback of the navigation process.
 0. Upon arrival of the destination, app ends navigation and generates voice notification. App stores data into database.
 
-###User views Crime Map
+###Crime Heat Map
 0. User launches app.
 0. App gets user's current location via GPS and project it into the LOCATION blank of the Crime Map screen as user's default choice of location.
 0. User either confirms the app's default choice of current location or choose to view the crime map at another location.
 0. User's chooses prefered time period for the crime map data intended to see.
 0. App receives user's inputs about location and time, and retrieves data with such input from the database.
+
+###Crime List
+0. User brings up list view
+0. User uses filters to specify radius, recentness, time of day, etc
+0. User reads list
+0. User views statistical graph by crime type, time, etc
 
 ##Architecture
 
