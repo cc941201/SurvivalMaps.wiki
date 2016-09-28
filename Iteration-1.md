@@ -83,9 +83,9 @@ Mobile Web platform
 0. User configures settings, which all have preset values. Setting options about crimes to alert include types of crime, radius of alert, recentness of crime record. Aside from these general display settings, user can also change Alert settings.  
 0. App processes user's input and configurations, and generates display of Crime Heat Map.
 0. App starts to trace user's movement and retrieves refreshed crime data records based on use's changing realtime location.
-0. User can choose to turn on/off background Alert notifications, change Alert ringtones etc. 
+0. User can choose to turn on/off background Survival Alert notifications, change Alert ringtones etc. 
 0. User can use app's default settings regarding the rules of notification generation.
-0. User can also configure Alert notification rules so that the app only generates background notification when the records that matches user's radius, recentness and type settings exceeds a certain amount. User can further set different values for different alert urgencies. For example, when count of crime records retrieved exceeds a lower value, the app only generates on-screen background notifications. But when count of crime records found exceeds a higher and thus more urgent value, the app generates background notification with alarm ringtone.
+0. For advanced users, they can also configure Alert notification rules so that the app only generates background notification when the records that matches user's radius, recentness and type settings exceeds a certain amount. User can further set different values for different alert urgencies. For example, when count of crime records retrieved exceeds a lower value, the app only generates on-screen background notifications. But when count of crime records found exceeds a higher and thus more urgent value, the app generates background notification with alarm ringtone.
 0. When the count of alerts is between the lower urgency value and higher urgency value, User can also choose to change the Survival Alert notification rules so that the app generates Alerts based on frequency or time periods. User gets periodical on-screen notifications based on user's preference when the app is running at background.
 
 ###User Views Crime List | To be Edited 
