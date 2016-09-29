@@ -76,7 +76,7 @@ Mobile Web platform
 0. App processes retrieved crime data records and arranges them into a listed form before displaying them on screen.
 0. User can further choose to display statistical graphs based on selected preference of display. When viewing such graphs, user can choose to change parameters that was set before, including type, radius and time of crime.
 
-###User sets Survival Pal
+###User Sets Survival Pal
 0. User launches app and open General Settings.
 0. User go to setting item Survival Pal.
 0. User input information of emergency contact person and save the information. App generates pop-up awaiting user's choice regarding whether to inform by text the added contact person of the newly-established fellowship.
@@ -96,11 +96,12 @@ Mobile Web platform
 0. For advanced users, they can also configure Alert notification rules so that the app only generates background notification when the records that matches user's radius, recentness and type settings exceeds a certain amount. User can further set different values for different alert urgencies. For example, when count of crime records retrieved exceeds a lower value, the app only generates on-screen background notifications. But when count of crime records found exceeds a higher and thus more urgent value, the app generates background notification with alarm ringtone. While doing so, the app also generates a red button on-screen which can issue a phone call with one click to the top priority Survival Pal, who might meanwhile be getting a text notification depending on the app user's Survival Pal settings.
 0. When the count of alerts is between the lower urgency value and higher urgency value, User can also choose to change the Survival Alert notification rules so that the app generates Alerts based on frequency or time periods. User gets periodical on-screen notifications based on user's preference when the app is running at background.
 
-###User Views Crime List | To be Edited 
-0. User brings up list view
-0. User uses filters to specify radius, recentness, time of day, etc
-0. User reads list
-0. User views statistical graph by crime type, time, etc
+###User Shares Navigation Route
+0. User launches app or goes to website.
+0. User inputs origination and destination.
+0. User chooses route and selects share.
+0. App or website generates QR code or web link.
+0. User scans the QR code or sends the link through messaging.
 
 ##Architecture
 
