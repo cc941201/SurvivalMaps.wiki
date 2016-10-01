@@ -33,7 +33,7 @@ In areas where crime remains a prominent issue, this app will be essential. Spec
 ####Crime Map
 
 * The pedestrian shall have a map view and be able to view a given area with an overlay of crime density in each area. 
-* Pedestrian map view will color-code streets in shades of red, yellow, and green to determine which streets are safe to travel on. A green street signifies a street that is safe to walk on, as determined by the application. A red-colored street signifies a street that is a high-crime street while a yellow-colored street signifies a street that is not particularly safe but not particularly dangerous (in the middle of a red-colored street and a green-colored street). 
+* Pedestrian map view will color-code streets in shades of red, yellow, and green to determine which streets are safe to travel on. A green street signifies a street that is safe to walk on, as determined by the application. A red-colored street signifies a street that is a high-crime street while a yellow-colored street signifies a street that is not particularly safe but not particularly dangerous.
 * The map will adjust the street colors to the time the pedestrian is using the application. As such, using the app at 2 pm would generate a different crime heat map than using the app at 2 am. 
 
 ####Routing Services
