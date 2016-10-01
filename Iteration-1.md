@@ -64,6 +64,7 @@ In areas where crime remains a prominent issue, this app will be essential. Spec
 ##Actors
 
 Pedestrian - the consumer using the app's features
+
 Administrator - the developer's account to maintain app's functionality 
 
 ##UI Sketches
