@@ -68,9 +68,7 @@ Administrator - the developer's account to maintain app's functionality
 
 ##UI Sketches
 
-##Domain Analysis
-
-##UML Class Design
+##Domain Model
 
 ##Use Cases
 ###User Uses Navigation
