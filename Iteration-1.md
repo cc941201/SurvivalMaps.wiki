@@ -32,7 +32,6 @@ In areas where crime remains a prominent issue, this app will be essential. Spec
 
 ####Crime Map
 
-* The pedestrian shall have a map view and be able to view a given area with an overlay of crime density in each area. 
 * Pedestrian map view will color-code streets in shades of red, yellow, and green to determine which streets are safe to travel on. A green street signifies a street that is safe to walk on, as determined by the application. A red-colored street signifies a street that is a high-crime street while a yellow-colored street signifies a street that is not particularly safe but not particularly dangerous.
 * The map will adjust the street colors to the time the pedestrian is using the application. As such, using the app at 2 pm would generate a different crime heat map than using the app at 2 am. 
 
@@ -51,9 +50,9 @@ In areas where crime remains a prominent issue, this app will be essential. Spec
 
 ####Safest vs. Quickest Route
 
-* The user will have a settings option to determine a safe vs. quick route. This will be done via a slider the user can use (see below). The quickest route will weigh safety to a lesser degree, providing the fastest route to the user, disregarding safety. The safest route will weigh the crime dots far more heavily, with a larger disregard for total time needed to get to a location. Options in the middle will adjust the algorithm to provide the experience requested; for example, a user who selects an option that is 3/4 on the right side of the bar will generate a route that is weighted 75% for the quickest route with 25% weight for safety.  
+* The user will have an option to determine a safe vs. quick route in the map view. This will be done via a slider the user can use (see below). The quickest route will weigh safety to a lesser degree, providing the fastest route to the user, disregarding safety. The safest route will weigh the crime dots far more heavily, with a larger disregard for total time needed to get to a location. Options in the middle will adjust the algorithm to provide the experience requested; for example, a user who selects an option that is 3/4 on the right side of the bar will generate a route that is weighted 75% for the quickest route with 25% weight for safety.  
 
-       Safest ___________[]___________ Quickest
+       Safest ___________Middle___________ Quickest
 
 ####Notifications When Entering High Crime Zone 
 
