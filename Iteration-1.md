@@ -2,9 +2,16 @@
 A Navigation App
 
 ##Vision Statement
-Our app aims to keep users safe while traveling between locations. 
  
-Common navigation apps entirely disregard safety when generating routes. For example, a mainstream navigation application like Google Maps might provide the fastest route, albeit through an incredibly dangerous neighborhood. In areas where crime remains a prominent issue, this app will be essential. Our mission is threefold:
+####The Problem
+
+Common navigation apps entirely disregard safety when generating routes. For example, a mainstream navigation app like Google Maps might provide the fastest route, albeit through an incredibly dangerous neighborhood. Common navigation apps also don't take into consideration the time at which a pedestrian is traveling at, as locations change in safety at different times; for example, a location that is perfectly safe at 2 pm may be quite dangerous at 2 am.  
+
+####Our Solution 
+
+Our app aims to keep users safe while traveling between locations. 
+
+In areas where crime remains a prominent issue, this app will be essential. Specifically, our mission is threefold:
 
 1. Provide the user with a crime density heat map which allows them to visually see safe and unsafe areas
 2. Provide routing services via voice navigation and visual display which take into account past crime data, time of travel and preference of safer vs. quicker route
