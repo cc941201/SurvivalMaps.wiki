@@ -126,6 +126,9 @@ Administrator - the developer's account to maintain app's functionality
 0. For advanced users, they can also configure Alert notification rules so that the app only generates background notification when the records that matches user's radius, recentness and type settings exceeds a certain amount. User can further set different values for different alert urgencies. For example, when count of crime records retrieved exceeds a lower value, the app only generates on-screen background notifications. But when count of crime records found exceeds a higher and thus more urgent value, the app generates background notification with alarm ringtone. While doing so, the app also generates a red button on-screen which can issue a phone call with one click to the top priority Survival Pal, who might meanwhile be getting a text notification depending on the app user's Survival Pal settings.
 0. When the count of alerts is between the lower urgency value and higher urgency value, User can also choose to change the Survival Alert notification rules so that the app generates Alerts based on frequency or time periods. User gets periodical on-screen notifications based on user's preference when the app is running at background.
 
+###User Evaluate Crime Data
+0. 
+
 ###User Shares Navigation Route
 0. User launches app or goes to website.
 0. User inputs origination and destination.
