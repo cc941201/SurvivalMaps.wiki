@@ -46,8 +46,8 @@ In areas where crime remains a prominent issue, this app will be essential. Spec
 
 ####Voice Navigation
 
-* The pedestrian will have voice prompts and voice navigation which will guide the pedestrian via turn-by-turn navigation. As (s)he follows the map's route, it will narrate the path that needs to be taken. For example, "turn right on North Charles Street in 500 meters"
-* The user will have the option to turn on or off the voice navigation as (s)he prefers, accessible in the settings view. 
+* The pedestrian will have voice prompts and voice navigation which will guide the pedestrian via turn-by-turn navigation. As (s)he follows the map's route, it will narrate the path that needs to be taken. For example, "turn right on North Charles Street in 500 meters".
+* The pedestrian will have the option to turn on or off the voice navigation as (s)he prefers, via the 'mute' button in the map view.
 
 ####Safest vs. Quickest Route
 
