@@ -21,7 +21,7 @@ In areas where crime remains a prominent issue, this app will be essential. Spec
 
 ####Overview of Features
 
-1. Crime Density Heat Map
+1. Crime Map
 1. Routing Services
 1. Voice navigation
 1. (E) Safest vs. Quickest Route
@@ -30,7 +30,7 @@ In areas where crime remains a prominent issue, this app will be essential. Spec
 
 (E) denotes extended feature
 
-####Crime Density Heat Map
+####Crime Map
 
 * The pedestrian shall have a map view and be able to view a given area with an overlay of crime density in each area. 
 * Pedestrian map view will color-code streets in shades of red, yellow, and green to determine which streets are safe to travel on. A green street signifies a street that is safe to walk on, as determined by the application. A red-colored street signifies a street that is a high-crime street while a yellow-colored street signifies a street that is not particularly safe but not particularly dangerous (in the middle of a red-colored street and a green-colored street). 
