@@ -4,6 +4,34 @@ A Navigation App
 ##Vision Statement
 
 ##Feature List
+General Overview | Map View
+
+* The pedestrian shall have a map view and be able to view a given area with an overlay of crime density in each area. 
+* Pedestrian map view will depict crime events depicted by dots.
+* Pedestrian map view will color-code map in shades of red and green for high crime density area.
+* The shades of green and red on the pedestrian map view will represent the density of crime: darker shades of red signify presence of crime in high density, lighter shades of red signify  presence of crime in low density. Lighter shades of green signify low crime density while darker shades of green signify very safe - low or non-existent crime areas. 
+* The map will adjust the crime density heat map to the time the user is using the application. As such, using the app at 2 pm would generate a different crime heat map than using the app at 2 am. 
+
+Routing Features | Map View 
+
+* The pedestrian can input their current address or use the iOS ‘Current Location’ feature to find their current location.
+* The pedestrian can move the map to view crime heat map of neighboring areas.
+* The pedestrian can type a destination and view the route to the destination on a bird's eye map view.
+* The pedestrian can select an option to navigate the map, which zooms into the current street and updates as they advance and turn.
+* The pedestrian will have voice prompts and voice navigation which will guide the pedestrian via turn-by-turn navigation. As (s)he follows the map's route, it will narrate the path that needs to be taken. For example, "turn right on North Charles Street in 500 meters"
+* The map will adjust the routing services to the time the user is using the application. As such, using the app at 2 pm would generate a different route than that of a 2 am search.  
+
+Settings View
+
+* The user will have a settings option to determine a safe vs. quick route. This will be done via a slider the user can use (see below). The quickest route will weigh safety to a lesser degree, providing the fastest route to the user, disregarding safety. The safest route will weigh the crime dots far more heavily, with a larger disregard for total time needed to get to a location. Options in the middle will adjust the algorithm to provide the experience requested; for example, a user who selects an option that is 3/4 on the right side of the bar will generate a route that is weighted 75% for the quickest route with 25% weight for safety.  
+
+Safest ___________[]___________ Quickest
+
+* The user will have the option to turn on or off the voice navigation as (s)he prefers. 
+
+Notifications 
+
+* The pedestrian will get a notification when (s)he enters a high crime zone. This notification will state, "Warning: entering a high crime zone area".
 
 ##UI Sketches
 
