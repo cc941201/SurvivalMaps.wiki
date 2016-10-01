@@ -34,8 +34,7 @@ In areas where crime remains a prominent issue, this app will be essential. Spec
 
 * The pedestrian shall have a map view and be able to view a given area with an overlay of crime density in each area. 
 * Pedestrian map view will show crime events represented by dots.
-* Pedestrian map view will color-code map in shades of red and green for high crime density area.
-* The shades of green and red on the pedestrian map view will represent the density of crime: darker shades of red signify presence of crime in high density, lighter shades of red signify  presence of crime in low density. Lighter shades of green signify low crime density while darker shades of green signify very safe - low or non-existent crime areas. 
+* Pedestrian map view will color-code map in shades of red and green for high crime density area. The shades of green and red on the pedestrian map view will represent the density of crime: darker shades of red signify presence of crime in high density, lighter shades of red signify  presence of crime in low density. Lighter shades of green signify low crime density while darker shades of green signify very safe - low or non-existent crime areas. 
 * The map will adjust the crime density heat map to the time the user is using the application. As such, using the app at 2 pm would generate a different crime heat map than using the app at 2 am. 
 
 ####Routing Services
