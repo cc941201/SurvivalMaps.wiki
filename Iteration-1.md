@@ -3,7 +3,7 @@ A Navigation App
 
 ##Vision Statement
 
-##Feature List (IN PROGRESS)
+##Feature List
 
 ##UI Sketches
 
