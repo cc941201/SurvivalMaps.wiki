@@ -50,13 +50,13 @@ In areas where crime remains a prominent issue, this app will be essential. Spec
 
 ####Safest vs. Quickest Route
 
-* The user will have an option to determine a safe vs. quick route in the map view. This will be done via a slider the user can use (see below). The quickest route will weigh safety to a lesser degree, providing the fastest route to the user, disregarding safety. The safest route will weigh the crime dots far more heavily, with a larger disregard for total time needed to get to a location. Options in the middle will adjust the algorithm to provide the experience requested; for example, a user who selects an option that is 3/4 on the right side of the bar will generate a route that is weighted 75% for the quickest route with 25% weight for safety.  
+* The user will have an option to determine a safe vs. quick route in the map view. This will be done via a slider the user can use (see below). The quickest route will weigh safety to a lesser degree, providing the fastest route to the user. The safest route will weigh the crime dots far more heavily, with a larger disregard for total time needed to get to a location. Options in the middle will adjust the algorithm accordingly; for example, a user who selects an option that is 3/4 on the right side of the bar will generate a route that is weighted 75% for the quickest route with 25% weight for safety.  
 
        Safest ___________Middle___________ Quickest
 
 ####Notifications When Entering High Crime Zone 
 
-* The pedestrian will get a notification when (s)he enters a high crime zone. This notification will state, "Warning: entering a high crime zone area".
+* The pedestrian will get a push notification when (s)he enters a high crime zone. This notification will state, "Warning: Entering a high crime zone area". These notifications will show while the app is running in the background. 
 
 ##Actors
 
