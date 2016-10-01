@@ -14,7 +14,7 @@ Our app aims to keep pedestrians safe while traveling between locations.
 In areas where crime remains a prominent issue, this app will be essential. Specifically, our mission is threefold:
 
 1. Provide the user with a crime density heat map which allows them to visually see safe and unsafe areas.
-2. Provide routing services via voice navigation and visual display which take into account past crime data, time of travel and preference of safer vs. quicker route.
+2. Provide routing services via voice navigation and visual display which take into account past crime data, time of day and preference of safer vs. quicker route.
 3. Alert the user when (s)he is in a high crime area. 
 
 ##Feature List
