@@ -33,9 +33,8 @@ In areas where crime remains a prominent issue, this app will be essential. Spec
 ####Crime Density Heat Map
 
 * The pedestrian shall have a map view and be able to view a given area with an overlay of crime density in each area. 
-* Pedestrian map view will show crime events represented by dots.
-* Pedestrian map view will color-code map in shades of red and green for high crime density area. The shades of green and red on the pedestrian map view will represent the density of crime: darker shades of red signify presence of crime in high density, lighter shades of red signify  presence of crime in low density. Lighter shades of green signify low crime density while darker shades of green signify very safe - low or non-existent crime areas. 
-* The map will adjust the crime density heat map to the time the user is using the application. As such, using the app at 2 pm would generate a different crime heat map than using the app at 2 am. 
+* Pedestrian map view will color-code streets in shades of red, yellow, and green to determine which streets are safe to travel on. A green street signifies a street that is safe to walk on, as determined by the application. A red-colored street signifies a street that is a high-crime street while a yellow-colored street signifies a street that is not particularly safe but not particularly dangerous (in the middle of a red-colored street and a green-colored street). 
+* The map will adjust the street colors to the time the pedestrian is using the application. As such, using the app at 2 pm would generate a different crime heat map than using the app at 2 am. 
 
 ####Routing Services
 
@@ -43,7 +42,7 @@ In areas where crime remains a prominent issue, this app will be essential. Spec
 * The pedestrian can move the map to view crime heat map of neighboring areas.
 * The pedestrian can type a destination and view the route to the destination on a bird's eye map view.
 * The pedestrian can select an option to navigate the map, which zooms into the current street and updates as they advance and turn.
-* The map will adjust the routing services to the time the user is using the application. As such, using the app at 2 pm would generate a different route than that of a 2 am search.  
+* The map will adjust the routing services to the time the pedestrian is using the application. As such, using the app at 2 pm would generate a different route than that of a 2 am search.  
 
 ####Voice Navigation
 
