@@ -71,65 +71,65 @@ Administrator - the developer's account to maintain app's functionality
 ##Use Cases
 ###Pedestrian Uses Navigation
 0. Pedestrian launches app and views map.
-0. App gets user's current location via GPS data, and projects it into the FROM field as the user's default choice of origination.
+0. App gets pedestrian's current location via GPS data, and projects it into the FROM field as the pedestrian's default choice of origination.
 0. Pedestrian can either use 'Current Location' option or enter in a address. 
 0. Pedestrian enters destination address in the TO field.
 0. Pedestrian slides the Quickest-Safest slider to indicate preference for the navigation.
 0. App generates suggested routes based on pedestrian's input of preference of security, orientation, destination and scheduled time.
-0. App confirms user's settings and choice of the current navigation and starts carry out the navigation. 
+0. App confirms pedestrian's settings and choice of the current navigation and starts carry out the navigation. 
 0. App generates live voice instructions and estimated arriving time.
-0.0. If user choose to end navigation before destination, app ends navigation and concurrent feed. App stores data about this navigation into database.
-0.0. If user deviates from the selected route, app generates voice notification and starts immediately recalculating new route from current location, with all other user's preferences unchanged.
-0. When close enough to the selected destination, app generates voice and visual notification on screen to inform the user and meanwhile generates a pop-up awaiting the user's feedback of the navigation process.
+0.0. If pedestrian choose to end navigation before destination, app ends navigation and concurrent feed. App stores data about this navigation into database.
+0.0. If pedestrian deviates from the selected route, app generates voice notification and starts immediately recalculating new route from current location, with all other pedestrian's preferences unchanged.
+0. When close enough to the selected destination, app generates voice and visual notification on screen to inform the pedestrian and meanwhile generates a pop-up awaiting the pedestrian's feedback of the navigation process.
 0. Upon arrival of the destination, app ends navigation and generates voice notification. App stores data into database.
 
-###User Views Crime Heat Map
-0. User launches app and select Crime Heat Map tab.
-0. App gets user's current location via GPS and project it into the LOCATION blank of the Crime Map screen as user's default choice of location.
-0. User either confirms the app's default choice of current location or choose to view the crime map at another location.
-0. User choose preference for crime data to view. Such preference options include radius of view, type of crime, and time of occurrence, supporting accuracy ranging from hour to year.
-0. App receives user's inputs about location, time and distance, and retrieves data with such input from the database.
+###Pedestrian Views Crime Heat Map
+0. Pedestrian launches app and select Crime Heat Map tab.
+0. App gets pedestrian's current location via GPS and project it into the LOCATION blank of the Crime Map screen as pedestrian's default choice of location.
+0. Pedestrian either confirms the app's default choice of current location or choose to view the crime map at another location.
+0. Pedestrian choose preference for crime data to view. Such preference options include radius of view, type of crime, and time of occurrence, supporting accuracy ranging from hour to year.
+0. App receives pedestrian's inputs about location, time and distance, and retrieves data with such input from the database.
 0. App processes retrieved crime data records and convert them into on-screen graphical representation, comprising of routes and streets accordingly colored.
-0. User can further choose to display statistical graphs based on selected preference of display. When viewing such graphs, user can choose to change the parameters set before, including type, radius and time of crime.
+0. Pedestrian can further choose to display statistical graphs based on selected preference of display. When viewing such graphs, pedestrian can choose to change the parameters set before, including type, radius and time of crime.
 
-###User Views Crime List
-0. User launches app and Crime List tab.
-0. App gets user's current location via GPS and project it into the LOCATION blank of the Crime Map screen as user's default choice of location.
-0. User either confirms the app's default choice of current location or choose to view the crime map at another location.
-0. User choose preference for crime data to view. Such preference options include radius of view, type of crime, and time of occurrence, supporting accuracy ranging from hour to year.
-0. App receives user's inputs about location, time and distance, and retrieves data with such input from the database.
+###Pedestrian Views Crime List
+0. Pedestrian launches app and Crime List tab.
+0. App gets pedestrian's current location via GPS and project it into the LOCATION blank of the Crime Map screen as pedestrian's default choice of location.
+0. Pedestrian either confirms the app's default choice of current location or choose to view the crime map at another location.
+0. Pedestrian choose preference for crime data to view. Such preference options include radius of view, type of crime, and time of occurrence, supporting accuracy ranging from hour to year.
+0. App receives pedestrian's inputs about location, time and distance, and retrieves data with such input from the database.
 0. App processes retrieved crime data records and arranges them into a listed form before displaying them on screen.
-0. User can further choose to display statistical graphs based on selected preference of display. When viewing such graphs, user can choose to change parameters that was set before, including type, radius and time of crime.
+0. Pedestrian can further choose to display statistical graphs based on selected preference of display. When viewing such graphs, pedestrian can choose to change parameters that was set before, including type, radius and time of crime.
 
-###User Sets Survival Pal | To be Editted
-0. User launches app and open General Settings.
-0. User go to setting item Survival Pal.
-0. User input information of emergency contact person and save the information. App generates pop-up awaiting user's choice regarding whether to inform by text the added contact person of the newly-established fellowship.
-0. User can change settings to allow app send automatic text notifications to Survival Pal under given circumstances, which includes user getting high urgency Survival Alert notifications.
-0. User can input more than one Survival Pal, and configure user's priority of contact among all the individuals.
+###Pedestrian Sets Survival Pal | To be Editted
+0. Pedestrian launches app and open General Settings.
+0. Pedestrian go to setting item Survival Pal.
+0. Pedestrian input information of emergency contact person and save the information. App generates pop-up awaiting pedestrian's choice regarding whether to inform by text the added contact person of the newly-established fellowship.
+0. Pedestrian can change settings to allow app send automatic text notifications to Survival Pal under given circumstances, which includes pedestrian getting high urgency Survival Alert notifications.
+0. Pedestrian can input more than one Survival Pal, and configure pedestrian's priority of contact among all the individuals.
 0. App saves contact information into database.
 
-###User Uses Survival Alert
-0. User launches app and switch to General Settings tab. User chooses to turn on the Survival Alert option.
-0. App get user's current location via GPS as the default value for the LOCATION blank of the SurvivalAlert Map UI.
-0. User either confirms default location so that the app applies to monitor crime alerts nearby or enters another location to monitor.
-0. User configures settings, which all have preset values. Setting options about crimes to alert include types of crime, radius of alert, recentness of crime record. Aside from these general display settings, user can also change Alert settings.  
-0. App processes user's input and configurations, and generates display of Crime Map.
-0. App starts to trace user's movement and retrieves refreshed crime data records based on use's changing realtime location.
-0. User can choose to turn on/off background Survival Alert notifications, change Alert ringtones etc. 
-0. User can use app's default settings regarding the rules of notification generation.
-0. For advanced users, they can also configure Alert notification rules so that the app only generates background notification when the records that matches user's radius, recentness and type settings exceeds a certain amount. User can further set different values for different alert urgencies. For example, when count of crime records retrieved exceeds a lower value, the app only generates on-screen background notifications. But when count of crime records found exceeds a higher and thus more urgent value, the app generates background notification with alarm ringtone. While doing so, the app also generates a red button on-screen which can issue a phone call with one click to the top priority Survival Pal, who might meanwhile be getting a text notification depending on the app user's Survival Pal settings.
-0. When the count of alerts is between the lower urgency value and higher urgency value, User can also choose to change the Survival Alert notification rules so that the app generates Alerts based on frequency or time periods. User gets periodical on-screen notifications based on user's preference when the app is running at background.
+###Pedestrian Uses Survival Alert
+0. Pedestrian launches app and switch to General Settings tab. Pedestrian chooses to turn on the Survival Alert option.
+0. App get pedestrian's current location via GPS as the default value for the LOCATION blank of the SurvivalAlert Map UI.
+0. Pedestrian either confirms default location so that the app applies to monitor crime alerts nearby or enters another location to monitor.
+0. Pedestrian configures settings, which all have preset values. Setting options about crimes to alert include types of crime, radius of alert, recentness of crime record. Aside from these general display settings, pedestrian can also change Alert settings.  
+0. App processes pedestrian's input and configurations, and generates display of Crime Map.
+0. App starts to trace pedestrian's movement and retrieves refreshed crime data records based on use's changing realtime location.
+0. Pedestrian can choose to turn on/off background Survival Alert notifications, change Alert ringtones etc. 
+0. Pedestrian can use app's default settings regarding the rules of notification generation.
+0. For advanced pedestrians, they can also configure Alert notification rules so that the app only generates background notification when the records that matches pedestrian's radius, recentness and type settings exceeds a certain amount. Pedestrian can further set different values for different alert urgencies. For example, when count of crime records retrieved exceeds a lower value, the app only generates on-screen background notifications. But when count of crime records found exceeds a higher and thus more urgent value, the app generates background notification with alarm ringtone. While doing so, the app also generates a red button on-screen which can issue a phone call with one click to the top priority Survival Pal, who might meanwhile be getting a text notification depending on the app pedestrian's Survival Pal settings.
+0. When the count of alerts is between the lower urgency value and higher urgency value, Pedestrian can also choose to change the Survival Alert notification rules so that the app generates Alerts based on frequency or time periods. Pedestrian gets periodical on-screen notifications based on pedestrian's preference when the app is running at background.
 
-###User Evaluate Crime Data
+###Pedestrian Evaluate Crime Data
 0. 
 
-###User Shares Navigation Route
-0. User launches app or goes to website.
-0. User inputs origination and destination.
-0. User chooses route and selects share.
+###Pedestrian Shares Navigation Route
+0. Pedestrian launches app or goes to website.
+0. Pedestrian inputs origination and destination.
+0. Pedestrian chooses route and selects share.
 0. App or website generates QR code or web link.
-0. User scans the QR code or sends the link through messaging.
+0. Pedestrian scans the QR code or sends the link through messaging.
 
 ##Architecture
 
