@@ -13,9 +13,9 @@ Our app aims to keep pedestrians safe while traveling between locations.
 
 In areas where crime remains a prominent issue, this app will be essential. Specifically, our mission is threefold:
 
-1. Provide the user with a crime density heat map which allows them to visually see safe and unsafe areas.
+1. Provide the pedestrian with a crime density heat map which allows them to visually see safe and unsafe areas.
 2. Provide routing services via voice navigation and visual display which take into account past crime data, time of day and preference of safer vs. quicker route.
-3. Alert the user when (s)he is in a high crime area. 
+3. Alert the pedestrian when (s)he is in a high crime area. 
 
 ##Feature List
 
@@ -53,11 +53,11 @@ In areas where crime remains a prominent issue, this app will be essential. Spec
 
 ####Premature Route Termination
 
-The user will have an X button available to end turn-by-turn navigation and to exit 'Navigation View' (in the process turning off voice & street navigation). The app will automatically switch to map view after exiting the navigation view.
+The pedestrian will have an X button available to end turn-by-turn navigation and to exit 'Navigation View' (in the process turning off voice & street navigation). The app will automatically switch to map view after exiting the navigation view.
 
 ####Safest vs. Quickest Route
 
-* The user will have an option to determine a safe vs. quick route in the map view. This will be done via a slider the user can use (see below). The quickest route will weigh safety to a lesser degree, providing the fastest route to the user. The safest route will weigh the crime dots far more heavily, with a larger disregard for total time needed to get to a location. Options in the middle will adjust the algorithm accordingly; for example, a user who selects an option that is 3/4 on the right side of the bar will generate a route that is weighted 75% for the quickest route with 25% weight for safety.  
+* The pedestrian will have an option to determine a safe vs. quick route in the map view. This will be done via a slider the pedestrian can use (see below). The quickest route will weigh safety to a lesser degree, providing the fastest route to the pedestrian. The safest route will weigh the crime dots far more heavily, with a larger disregard for total time needed to get to a location. Options in the middle will adjust the algorithm accordingly; for example, a pedestrian who selects an option that is 3/4 on the right side of the bar will generate a route that is weighted 75% for the quickest route with 25% weight for safety.  
 
        Safest ___________Middle___________ Quickest
 
@@ -85,18 +85,18 @@ Administrator - the developer's account to maintain app's functionality
 0. App generates suggested route based on pedestrian's input of preference of safety, origination, destination and current time.
 0. App displays 'Navigation View' which displays route and starts voice navigation.
 0. App displays estimated arrival time in 'Navigation View'.
-0. If pedestrian chooses to end navigation pre-maturely (before arriving at destination), the user can click the 'X' button, stopping turn-by-turn navigation and exiting 'Navigation View' (turning off voice navigation). The app then switches to the map view.
+0. If pedestrian chooses to end navigation pre-maturely (before arriving at destination), the pedestrian can click the 'X' button, stopping turn-by-turn navigation and exiting 'Navigation View' (turning off voice navigation). The app then switches to the map view.
 0. If pedestrian deviates from the app's displayed route, the app will narrate "Rerouting" and the app will recalculate a new route from deviated location, using the pedestrian's initial route preferences.
 0. Upon arrival of the destination, app ends 'Navigation Mode' and immediately switches to 'Map View' and states, "Arrived at location". 
 
 ###Pedestrian Views Crime Map
-0. Pedestrian launches app which displays 'Map View' - a crime map based on user's current location with nearby streets colored red, yellow, or green.
+0. Pedestrian launches app which displays 'Map View' - a crime map based on pedestrian's current location with nearby streets colored red, yellow, or green.
 0. Pedestrian can change the origination address to view crime map of a different area or can move map with finger to see crime map in a different location. 
 0. App processes retrieved crime data records to generate street danger colors (red, yellow, or green).
 
 ###Pedestrian Uses Dangerous Location Notification
 0. Pedestrian receives a push notification when entering a red or yellow colored street. 
-0. If the user does not want push notifications, they can turn notifications off in the phone's iOS Settings. 
+0. If the pedestrian does not want push notifications, they can turn notifications off in the phone's iOS Settings. 
 
 ##Architecture
 
