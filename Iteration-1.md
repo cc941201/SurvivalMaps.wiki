@@ -69,16 +69,13 @@ Administrator - the developer's account to maintain app's functionality
 ##Domain Model
 
 ##Use Cases
-###User Uses Navigation
-0. User launches app and switch to Navigation tab.
-0. App gets user's current orientation via GPS data, and project it into the FROM blank as the user's default choice of orientation.
-0. User's either confirm's the app's automatic choice of orientation or re-enter choice.
-0. User confirms choice of Navigation.
-0. User selects destination in the TO blank and confirms choice.
-0. User selects scheduled time period or time point for the navigation.
-0. User slides the Quickest-Safest slider to indicate preference for the navigation.
-0. App generates pop-up asking whether user would like to configure advanced settings. Advanced settings include Via location, which the user can choose to stop by before reaching the final destination. Advanced settings also include Exception location, which user can specify by on-map plot and radius so that the app does not rule out all desired routes due to algorithm's concern for safety.
-0. App generates suggested routes based on user's inputs of preference of security, orientation, destination and scheduled time.
+###Pedestrian Uses Navigation
+0. Pedestrian launches app and views map.
+0. App gets user's current location via GPS data, and projects it into the FROM field as the user's default choice of origination.
+0. Pedestrian can either use 'Current Location' option or enter in a address. 
+0. Pedestrian enters destination address in the TO field.
+0. Pedestrian slides the Quickest-Safest slider to indicate preference for the navigation.
+0. App generates suggested routes based on pedestrian's input of preference of security, orientation, destination and scheduled time.
 0. App confirms user's settings and choice of the current navigation and starts carry out the navigation. 
 0. App generates live voice instructions and estimated arriving time.
 0.0. If user choose to end navigation before destination, app ends navigation and concurrent feed. App stores data about this navigation into database.
