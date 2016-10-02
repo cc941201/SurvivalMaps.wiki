@@ -92,7 +92,7 @@ Administrator - the developer's account to maintain app's functionality
 0. User either confirms the app's default choice of current location or choose to view the crime map at another location.
 0. User choose preference for crime data to view. Such preference options include radius of view, type of crime, and time of occurrence, supporting accuracy ranging from hour to year.
 0. App receives user's inputs about location, time and distance, and retrieves data with such input from the database.
-0. App processes retrieved crime data records and convert them into on-screen graphical representation.
+0. App processes retrieved crime data records and convert them into on-screen graphical representation, comprising of routes and streets accordingly colored.
 0. User can further choose to display statistical graphs based on selected preference of display. When viewing such graphs, user can choose to change the parameters set before, including type, radius and time of crime.
 
 ###User Views Crime List
@@ -104,7 +104,7 @@ Administrator - the developer's account to maintain app's functionality
 0. App processes retrieved crime data records and arranges them into a listed form before displaying them on screen.
 0. User can further choose to display statistical graphs based on selected preference of display. When viewing such graphs, user can choose to change parameters that was set before, including type, radius and time of crime.
 
-###User Sets Survival Pal
+###User Sets Survival Pal | To be Editted
 0. User launches app and open General Settings.
 0. User go to setting item Survival Pal.
 0. User input information of emergency contact person and save the information. App generates pop-up awaiting user's choice regarding whether to inform by text the added contact person of the newly-established fellowship.
@@ -113,11 +113,11 @@ Administrator - the developer's account to maintain app's functionality
 0. App saves contact information into database.
 
 ###User Uses Survival Alert
-0. User launches app and switch to Survival Alert tab.
+0. User launches app and switch to General Settings tab. User chooses to turn on the Survival Alert option.
 0. App get user's current location via GPS as the default value for the LOCATION blank of the SurvivalAlert Map UI.
 0. User either confirms default location so that the app applies to monitor crime alerts nearby or enters another location to monitor.
 0. User configures settings, which all have preset values. Setting options about crimes to alert include types of crime, radius of alert, recentness of crime record. Aside from these general display settings, user can also change Alert settings.  
-0. App processes user's input and configurations, and generates display of Crime Heat Map.
+0. App processes user's input and configurations, and generates display of Crime Map.
 0. App starts to trace user's movement and retrieves refreshed crime data records based on use's changing realtime location.
 0. User can choose to turn on/off background Survival Alert notifications, change Alert ringtones etc. 
 0. User can use app's default settings regarding the rules of notification generation.
