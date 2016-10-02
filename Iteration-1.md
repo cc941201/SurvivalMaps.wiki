@@ -72,13 +72,13 @@ Administrator - the developer's account to maintain app's functionality
 ###Pedestrian Uses Navigation
 0. Pedestrian launches app and views map.
 0. App gets pedestrian's current location via GPS data, and projects it into the FROM field as the pedestrian's default choice of origination.
-0. Pedestrian can either use 'Current Location' option or enter in a address. 
+0. Pedestrian can either use 'Current Location' option (described above) or enter in an address. 
 0. Pedestrian enters destination address in the TO field.
-0. Pedestrian slides the Quickest-Safest slider to indicate preference for the navigation.
-0. App generates suggested routes based on pedestrian's input of preference of security, orientation, destination and scheduled time.
-0. App confirms pedestrian's settings and choice of the current navigation and starts carry out the navigation. 
-0. App generates live voice instructions and estimated arriving time.
-0.0. If pedestrian choose to end navigation before destination, app ends navigation and concurrent feed. App stores data about this navigation into database.
+0. Pedestrian slides the Quickest-Safest slider to indicate preference for safety of travel.
+0. App generates suggested route based on pedestrian's input of preference of safety, origination, destination and current time.
+0. App displays 'Navigation View' which displays route and starts live voice navigation.
+0. App displays estimated arrival time in 'Navigation View'.
+0.0. If pedestrian chooses to end navigation before destination, app ends navigation and concurrent feed.
 0.0. If pedestrian deviates from the selected route, app generates voice notification and starts immediately recalculating new route from current location, with all other pedestrian's preferences unchanged.
 0. When close enough to the selected destination, app generates voice and visual notification on screen to inform the pedestrian and meanwhile generates a pop-up awaiting the pedestrian's feedback of the navigation process.
 0. Upon arrival of the destination, app ends navigation and generates voice notification. App stores data into database.
