@@ -70,7 +70,7 @@ Administrator - the developer's account to maintain app's functionality
 
 ##Use Cases
 ###User Uses Navigation
-0. User launches app and switch t Navigation tab.
+0. User launches app and switch to Navigation tab.
 0. App gets user's current orientation via GPS data, and project it into the FROM blank as the user's default choice of orientation.
 0. User's either confirm's the app's automatic choice of orientation or re-enter choice.
 0. User confirms choice of Navigation.
