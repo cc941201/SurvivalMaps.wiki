@@ -23,7 +23,8 @@ In areas where crime remains a prominent issue, this app will be essential. Spec
 
 1. Crime Map
 1. Routing Services
-1. Voice navigation
+1. Voice Navigation
+1. Premature Route Termination
 1. (E) Safest vs. Quickest Route
 1. (E) Map Adjusts to Time of Navigation
 1. (E) Notifications When Entering High Crime Zone
@@ -47,6 +48,9 @@ In areas where crime remains a prominent issue, this app will be essential. Spec
 
 * The pedestrian will have voice prompts and voice navigation which will guide the pedestrian via turn-by-turn navigation. As (s)he follows the map's route, it will narrate the path that needs to be taken. For example, "turn right on North Charles Street in 500 meters".
 * The pedestrian will have the option to turn on or off the voice navigation as (s)he prefers, via the 'mute' button in the map view.
+
+####Premature Route Termination
+The user will have an X button available throughout Navigation  'Navigation View' that allows them to exit navigation mode (turning off voice & street navigation) 
 
 ####Safest vs. Quickest Route
 
