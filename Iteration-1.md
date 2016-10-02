@@ -36,13 +36,15 @@ In areas where crime remains a prominent issue, this app will be essential. Spec
 * Pedestrian map view will color-code streets in shades of red, yellow, and green to determine which streets are safe to travel on. A green street signifies a street that is safe to walk on, as determined by the application. A red-colored street signifies a street that is a high-crime street while a yellow-colored street signifies a street that is not particularly safe but not particularly dangerous.
 * The map will adjust the street colors to the time the pedestrian is using the application. As such, using the app at 2 pm would generate a different crime heat map than using the app at 2 am. 
 
-####Routing Services
+####Routing Services | Navigation View
 
 * The pedestrian can input their current address or use the iOS ‘Current Location’ feature to find their current location.
 * The pedestrian can move the map to view crime heat map of neighboring areas.
 * The pedestrian can type a destination and view the route to the destination on a bird's eye map view.
 * The pedestrian can select an option to navigate the map, which zooms into the current street and updates as they advance and turn.
 * The map will adjust the routing services to the time the pedestrian is using the application. As such, using the app at 2 pm would generate a different route than that of a 2 am search.  
+* If pedestrian deviates from the selected route, app generates voice notification and starts immediately recalculating new route from current location, with all other pedestrian's preferences unchanged.
+* Upon arrival of the destination, app ends 'Navigation View' and immediately switches to 'Map View' and states, "Arrived at location". 
 
 ####Voice Navigation
 
