@@ -81,8 +81,8 @@ Administrator - the developer's account to maintain app's functionality
 0. App generates suggested routes based on user's inputs of preference of security, orientation, destination and scheduled time.
 0. App confirms user's settings and choice of the current navigation and starts carry out the navigation. 
 0. App generates live voice instructions and estimated arriving time.
-0. If user choose to end navigation before destination, app ends navigation and concurrent feed. App stores data about this navigation into database.
-0. If user deviates from the selected route, app generates voice notification and starts immediately recalculating new route from current location, with all other user's preferences unchanged.
+0.0. If user choose to end navigation before destination, app ends navigation and concurrent feed. App stores data about this navigation into database.
+0.0. If user deviates from the selected route, app generates voice notification and starts immediately recalculating new route from current location, with all other user's preferences unchanged.
 0. When close enough to the selected destination, app generates voice and visual notification on screen to inform the user and meanwhile generates a pop-up awaiting the user's feedback of the navigation process.
 0. Upon arrival of the destination, app ends navigation and generates voice notification. App stores data into database.
 
