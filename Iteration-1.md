@@ -50,7 +50,8 @@ In areas where crime remains a prominent issue, this app will be essential. Spec
 * The pedestrian will have the option to turn on or off the voice navigation as (s)he prefers, via the 'mute' button in the map view.
 
 ####Premature Route Termination
-The user will have an X button available throughout Navigation  'Navigation View' that allows them to exit navigation mode (turning off voice & street navigation) 
+
+The user will have an X button available to end turn-by-turn navigation and to exit 'Navigation View' (in the process turning off voice & street navigation) 
 
 ####Safest vs. Quickest Route
 
