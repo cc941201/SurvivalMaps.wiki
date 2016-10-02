@@ -78,7 +78,7 @@ Administrator - the developer's account to maintain app's functionality
 0. App generates suggested route based on pedestrian's input of preference of safety, origination, destination and current time.
 0. App displays 'Navigation View' which displays route and starts live voice navigation.
 0. App displays estimated arrival time in 'Navigation View'.
-0.0. If pedestrian chooses to end navigation before destination, app ends navigation and concurrent feed.
+0.0. If pedestrian chooses to end navigation before destination, app ends navigation and concurrent feed. The app switches to the map view.
 0.0. If pedestrian deviates from the selected route, app generates voice notification and starts immediately recalculating new route from current location, with all other pedestrian's preferences unchanged.
 0. When close enough to the selected destination, app generates voice and visual notification on screen to inform the pedestrian and meanwhile generates a pop-up awaiting the pedestrian's feedback of the navigation process.
 0. Upon arrival of the destination, app ends navigation and generates voice notification. App stores data into database.
