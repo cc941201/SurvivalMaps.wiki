@@ -73,6 +73,7 @@ Administrator - the developer's account to maintain app's functionality
 
 ##UI Sketches
 
+
 ##Domain Model
 
 ##Use Cases
