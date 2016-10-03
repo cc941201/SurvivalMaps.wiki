@@ -72,16 +72,14 @@ Pedestrian - the consumer using the app's features
 Administrator - the developer's account to maintain app's functionality 
 
 ##UI Sketches
-![](https://github.com/jhu-oose/2016-group-4/blob/jeanaUISketches/oose_it1Crime%20Map.jpg) Testing.
-
+![](https://github.com/jhu-oose/2016-group-4/blob/jeanaUISketches/oose_it1Crime%20Map.jpg) 
+Home page with map view of color-coded streets based on crime rates at current time of day.
 ![](https://github.com/jhu-oose/2016-group-4/blob/jeanaUISketches/oose_it1Choose%20Location.jpg)
-Testing
+Pedestrian inputs their current address or destination.
 ![](https://github.com/jhu-oose/2016-group-4/blob/jeanaUISketches/oose_it1Safe%20Route.jpg)
-
+Pedestrian has the option to choose the safest route. 
 ![](https://github.com/jhu-oose/2016-group-4/blob/jeanaUISketches/oose_it1Quick%20Route.jpg)
-
-Testing
-
+Pedestrian has the option to choose the quickest route. (Middle selection weighs both options evenly)
 ![](https://github.com/jhu-oose/2016-group-4/blob/jeanaUISketches/oose_it1Navigation.jpg)
 
 ![](https://github.com/jhu-oose/2016-group-4/blob/jeanaUISketches/oose_it1Push%20Notification%20Navigation.jpg)
