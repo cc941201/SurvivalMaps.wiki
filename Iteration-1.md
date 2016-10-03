@@ -97,6 +97,7 @@ Pedestrian has the option to choose the quickest route. (Middle selection weighs
 ![](https://github.com/jhu-oose/2016-group-4/blob/jeanaUISketches/oose_it1Push%20Notification%20Lock%20Screen.jpg)
 
 ##Domain Model
+![Domain Model Diagram](https://github.com/jhu-oose/2016-group-4/blob/cnoellekb-domain-model/domain_model.png)
 
 ##Use Cases
 ###Pedestrian Uses Navigation
