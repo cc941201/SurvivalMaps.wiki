@@ -72,13 +72,15 @@ Pedestrian - the consumer using the app's features
 Administrator - the developer's account to maintain app's functionality 
 
 ##UI Sketches
-![](https://github.com/jhu-oose/2016-group-4/blob/jeanaUISketches/oose_it1Crime%20Map.jpg)
+![](https://github.com/jhu-oose/2016-group-4/blob/jeanaUISketches/oose_it1Crime%20Map.jpg) Testing.
 
 ![](https://github.com/jhu-oose/2016-group-4/blob/jeanaUISketches/oose_it1Choose%20Location.jpg)
-
+Testing
 ![](https://github.com/jhu-oose/2016-group-4/blob/jeanaUISketches/oose_it1Safe%20Route.jpg)
 
 ![](https://github.com/jhu-oose/2016-group-4/blob/jeanaUISketches/oose_it1Quick%20Route.jpg)
+
+Testing
 
 ![](https://github.com/jhu-oose/2016-group-4/blob/jeanaUISketches/oose_it1Navigation.jpg)
 
