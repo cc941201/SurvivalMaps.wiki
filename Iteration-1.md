@@ -72,7 +72,7 @@ Pedestrian - the consumer using the app's features
 Administrator - the developer's account to maintain app's functionality 
 
 ##UI Sketches
-
+![](https://github.com/jhu-oose/2016-group-4/blob/master/oose_it1Choose%20Location.jpg)
 
 ##Domain Model
 
