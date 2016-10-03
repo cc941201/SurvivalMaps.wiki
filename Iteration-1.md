@@ -99,6 +99,7 @@ Administrator - the developer's account to maintain app's functionality
 0. If the pedestrian does not want push notifications, they can turn notifications off in the phone's iOS Settings. 
 
 ##Architecture
-
+###Component Diagram
+![](https://github.com/jhu-oose/2016-group-4/blob/a4aa270fd89ceda95a8ac84071dabd98e84fe49d/Survival%20Component%20Diagram%202016-10-02%2020.40.18.png?raw=true)
 ##Miscellaneous Notes
 Our prototype app name is 'Survival'. We give credit to Scott Smith for the idea.
