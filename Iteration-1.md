@@ -75,31 +75,43 @@ Administrator - the developer's account to maintain app's functionality
 
 ####Crime Map
 Home page with bird's eye map view of color-coded streets based on crime rates at current time of day.
+
+Clicking the text fields leads to Enter Location screen.
+
 ![](https://github.com/jhu-oose/2016-group-4/blob/jeanaUISketches/oose_it1Crime%20Map.jpg) 
 
 ####Enter Location
 Pedestrian inputs their current address or destination.
+
 ![](https://github.com/jhu-oose/2016-group-4/blob/jeanaUISketches/oose_it1Choose%20Location.jpg)
 
 ####Routing Services - Safe Option
-Pedestrian has the option to choose the safest route. 
+Pedestrian has the option to choose the safest route using the Safe-Quick slider. 
+The blue navigation button starts navigation in the Navigation View screen.
+
 ![](https://github.com/jhu-oose/2016-group-4/blob/jeanaUISketches/oose_it1Safe%20Route.jpg)
 
 ####Routing Services - Quickest Option
-Pedestrian has the option to choose the quickest route. (Middle selection in the slider weighs both options evenly)
+Pedestrian has the option to generate the quickest route. (Middle selection in the slider weighs both options evenly)
+The blue navigation button starts navigation in the Navigation View screen.
+
 ![](https://github.com/jhu-oose/2016-group-4/blob/jeanaUISketches/oose_it1Quick%20Route.jpg)
 
-####Navigation
-Map view zooms into current street during navigation. Pedestrian has the option to turn the voice navigation on or off by pressing the 'mute' button in the bottom right. 
+####Navigation View
+Map view zooms into current street during navigation. 
+Pedestrian has the option to turn the voice navigation on or off by pressing the 'mute' button in the bottom right. 
 Pedestrian has the option to terminate navigation prematurely by pressing the X button on the bottom left and return to the Crime Map screen.
+
 ![](https://github.com/jhu-oose/2016-group-4/blob/jeanaUISketches/oose_it1Navigation.jpg)
 
 ####Push Notifications
 Pedestrian will get a push notification when entering a high crime zone.
+
 ![](https://github.com/jhu-oose/2016-group-4/blob/jeanaUISketches/oose_it1Push%20Notification%20Navigation.jpg)
 
 ####Background Push Notifications
 Pedestrian will receive push notifications when entering a high crime zone while the app is running in the background.
+
 ![](https://github.com/jhu-oose/2016-group-4/blob/jeanaUISketches/oose_it1Push%20Notification%20Lock%20Screen.jpg)
 
 ##Domain Model
@@ -113,7 +125,7 @@ Pedestrian will receive push notifications when entering a high crime zone while
 0. Pedestrian enters destination address in the TO field.
 0. Pedestrian slides the Quickest-Safest slider to indicate preference for safety of travel.
 0. App generates suggested route based on pedestrian's input of preference of safety, origination, destination and current time.
-0. App displays 'Navigation View' which displays route and starts voice navigation.
+0. App displays 'Navigation View' after clicking blue navigation button which displays route and starts voice navigation.
 0. App displays estimated arrival time in 'Navigation View'.
 0. If pedestrian chooses to end navigation pre-maturely (before arriving at destination), the pedestrian can click the 'X' button, stopping turn-by-turn navigation and exiting 'Navigation View' (turning off voice navigation). The app then switches to the map view.
 0. If pedestrian deviates from the app's displayed route, the app will narrate "Rerouting" and the app will recalculate a new route from deviated location, using the pedestrian's initial route preferences.
