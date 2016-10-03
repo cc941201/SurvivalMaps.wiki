@@ -72,6 +72,8 @@ Pedestrian - the consumer using the app's features
 Administrator - the developer's account to maintain app's functionality 
 
 ##UI Sketches
+
+####Crime Map
 ![](https://github.com/jhu-oose/2016-group-4/blob/jeanaUISketches/oose_it1Crime%20Map.jpg) 
 
 Home page with map view of color-coded streets based on crime rates at current time of day.
