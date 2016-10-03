@@ -1,4 +1,4 @@
-#Survival
+#SURVIVAL
 A Navigation App
 
 ##Vision Statement
@@ -57,7 +57,7 @@ The pedestrian will have an X button available to end turn-by-turn navigation an
 
 ####Safest vs. Quickest Route
 
-* The pedestrian will have an option to determine a safe vs. quick route in the map view. This will be done via a slider the pedestrian can use (see below). The quickest route will weigh safety to a lesser degree, providing the fastest route to the pedestrian. The safest route will weigh the crime dots far more heavily, with a larger disregard for total time needed to get to a location. Options in the middle will adjust the algorithm accordingly; for example, a pedestrian who selects an option that is 3/4 on the right side of the bar will generate a route that is weighted 75% for the quickest route with 25% weight for safety.  
+* The pedestrian will have an option to determine a safe vs. quick route in the map view. This will be done via a slider the pedestrian can use (see below). The quickest route will weigh safety to a lesser degree, providing the fastest route to the pedestrian. The safest route will weigh the crime dots far more heavily, with a larger disregard for total time needed to get to a location. The option in the middle will adjust the algorithm to generate a route that is weighted 50% for the quickest route with 50% weight for safety.  
 
        Safest ___________Middle___________ Quickest
 
