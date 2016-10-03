@@ -100,7 +100,7 @@ Administrator - the developer's account to maintain app's functionality
 
 ##Architecture
 ###Component Diagram
-![](https://github.com/jhu-oose/2016-group-4/blob/vegito2002-patch-1/Screenshot%202016-10-02%2022.22.29.png?raw=true)
+![](https://github.com/jhu-oose/2016-group-4/blob/vegito2002-patch-1/Screenshot%202016-10-02%2022.53.24.png?raw=true)
 ###Deployment Diagram
 ![](https://github.com/jhu-oose/2016-group-4/blob/vegito2002-patch-1/Screenshot%202016-10-02%2022.24.23.png?raw=true)
 
