@@ -44,7 +44,7 @@ In areas where crime remains a prominent issue, this app will be essential. Spec
 * The pedestrian can select an option to navigate the map, which zooms into the current street and updates as they advance and turn.
 * The map will adjust the routing services to the time the pedestrian is using the application. As such, using the app at 2 pm would generate a different route than that of a 2 am search.  
 * If pedestrian deviates from the selected route, app generates voice notification and starts immediately recalculating new route from current location, with all other pedestrian's preferences unchanged.
-* Upon arrival of the destination, app ends 'Navigation View' and immediately switches to 'Map View' and states, "Arrived at location". 
+* Upon arrival of the destination, app ends 'Navigation View' and immediately switches to 'Map View' and verbally states, "Arrived at location". 
 
 ####Voice Navigation
 
@@ -110,7 +110,7 @@ Pedestrian has the option to choose the quickest route. (Middle selection weighs
 0. App displays estimated arrival time in 'Navigation View'.
 0. If pedestrian chooses to end navigation pre-maturely (before arriving at destination), the pedestrian can click the 'X' button, stopping turn-by-turn navigation and exiting 'Navigation View' (turning off voice navigation). The app then switches to the map view.
 0. If pedestrian deviates from the app's displayed route, the app will narrate "Rerouting" and the app will recalculate a new route from deviated location, using the pedestrian's initial route preferences.
-0. Upon arrival of the destination, app ends 'Navigation Mode' and immediately switches to 'Map View' and states, "Arrived at location". 
+0. Upon arrival of the destination, app ends 'Navigation Mode' and immediately switches to 'Map View' and verbally states, "Arrived at location". 
 
 ###Pedestrian Views Crime Map
 0. Pedestrian launches app which displays 'Map View' - a crime map based on pedestrian's current location with nearby streets colored red, yellow, or green.
