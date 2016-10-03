@@ -100,6 +100,9 @@ Administrator - the developer's account to maintain app's functionality
 
 ##Architecture
 ###Component Diagram
-![](https://github.com/jhu-oose/2016-group-4/blob/a4aa270fd89ceda95a8ac84071dabd98e84fe49d/Survival%20Component%20Diagram%202016-10-02%2020.40.18.png?raw=true)
+![](https://github.com/jhu-oose/2016-group-4/blob/vegito2002-patch-1/Screenshot%202016-10-02%2022.22.29.png?raw=true)
+###Deployment Diagram
+![](https://github.com/jhu-oose/2016-group-4/blob/vegito2002-patch-1/Screenshot%202016-10-02%2022.24.23.png?raw=true)
+
 ##Miscellaneous Notes
 Our prototype app name is 'Survival'. We give credit to Scott Smith for the idea.
