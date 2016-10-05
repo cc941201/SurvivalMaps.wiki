@@ -141,6 +141,8 @@ Pedestrian will receive push notifications when entering a high crime zone while
 0. If the pedestrian does not want push notifications, they can turn notifications off in the phone's iOS Settings. 
 
 ##Architecture
+0. Spark of Java and MySQL on the server side.
+0. Swift on the client side.
 ###Component Diagram
 ![](https://github.com/jhu-oose/2016-group-4/blob/vegito2002-patch-1/Screenshot%202016-10-02%2022.53.24.png?raw=true)
 ###Deployment Diagram
