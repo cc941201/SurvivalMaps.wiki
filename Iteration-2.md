@@ -7,11 +7,13 @@
 * Routing Services
 * Voice Navigation
 * Premature Route Termination
+* Fuzzy user input and app provide candidate locations
+* Safest vs. Quickest Route
 
 ####Extended Features
-* Safest vs. Quickest Route
 * Map Adjusts to Time of Navigation
 * Notifications When Entering High Crime Zone
+* Drop pin to select location.
 
 ##GUI Sketches
 
