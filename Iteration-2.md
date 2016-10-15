@@ -15,6 +15,11 @@
 ##GUI Sketches
 
 ##Architecture
+Added specification of implementation:
+* Spark of Java and MySQL on the server side.
+* Swift on the client side.
+
+No changes to the diagrams.
 
 ##Use-cases
 
@@ -23,7 +28,7 @@
 ##Class Diagram
 
 ##Code documentation
-
+Generated from [jazzy](https://github.com/realm/jazzy) and JavaDoc `documentation`
 ##Resources
 
 ##Updated Activity Diagram
