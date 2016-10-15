@@ -12,6 +12,7 @@
 * Safest vs. Quickest Route
 * Map Adjusts to Time of Navigation
 * Notifications When Entering High Crime Zone
+
 ##GUI Sketches
 
 ##Architecture
@@ -28,7 +29,9 @@ No changes to the diagrams.
 ##Class Diagram
 
 ##Code documentation
-Generated from [jazzy](https://github.com/realm/jazzy) and JavaDoc `documentation`
+Generated from [jazzy](https://github.com/realm/jazzy) and JavaDoc from the source code into the `documentation` branch.
+
+
 ##Resources
 
 ##Updated Activity Diagram
