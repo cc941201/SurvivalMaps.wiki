@@ -68,6 +68,7 @@ No changes to the diagrams.
 ##Use-cases
 
 Pedestrian Downloads App
+
 1. Pedestrian visits iOS App Store to download app
 
 1. Pedestrian searches 'Survival Maps' in the iOS App Store and locates our app
@@ -77,46 +78,80 @@ Pedestrian Downloads App
 1. App installs on phone
 
 Pedestrian Views Map 
+
 1. Pedestrian opens downloaded app
+
 1. Pedestrian views map which auto-starts at current location, or last location if location services is disabled
+
 
 Pedestrian Opens Application 
+
 1. Pedestrian opens downloaded app
+
 1. Pedestrian views map which auto-starts at current location, or last location if location services is disabled
+
 1. The app's 'Map View' displays a crime map based on pedestrian's current location with nearby streets colored red, yellow, or green.
+
 1. Pedestrian moves screen around with fingers to view crime map of different areas
-1. App processes retrieved crime data records to generate street danger colors (red, yellow, or green).
+
+1. App processes retrieved crime data records to generate street danger colors (red, yellow, or green)
+
 
 Pedestrian Zooms In/Out While Viewing Map
+
 1. Pedestrian opens downloaded app
+
 1. Pedestrian views map which auto-starts at current location, or last location if location services is disabled
+
 1. Pedestrian zooms in and out of screen with pinching motion with fingers to view more or less of the crime map on the screen
+
 1. As pedestrian navigates, app processes retrieved crime data records to generate street danger colors (red, yellow, or green)
 
+
 Pedestrian Turns On Notifications on First Usage
+
 1. Pedestrian opens newly downloaded app
+
 1. App displays a pop-up which asks the pedestrian to give it push notification access
+
 1. Pedestrian grants app push notification access 
 
+
 Pedestrian Turns On Notifications After First Usage
+
 1. Pedestrian navigates to 'Settings', then to 'Survival Maps' app
+
 1. Under 'Allow Survival Maps to Access' heading, pedestrian taps 'Notification' 
+
 1. Pedestrian turns on notification by clicking 'Allow Notifications' so that slider is green
 
+
 Pedestrian Turns Off Notifications on First Usage
+
 1. Pedestrian opens newly downloaded app
+
 1. App displays a pop-up which asks the pedestrian to give it push notification access
+
 1. Pedestrian selects "Cancel" on the pop-up to prevent push notifications 
 
+
 Pedestrian Turns Off Notifications After First Usage
+
 1. Pedestrian navigates to 'Settings', then to 'Survival Maps' app
+
 1. Under 'Allow Survival Maps to Access' heading, pedestrian taps 'Notification' 
+
 1. Pedestrian turns off notifications by clicking 'Allow Notifications', so that slider is greyed out
 
+
 Pedestrian Adjusts Notification Settings
+
 1. Pedestrian navigates to 'Settings', then to 'Survival Maps' app
+
 1. Under 'Allow Survival Maps to Access' heading, pedestrian taps 'Notification' 
+
 1. Pedestrian selects whether the notifications should appear as banners or alerts, as well as whether they should appear in the notification center and/or lock screen, and with or without sounds
+
 
 (To be completed)
 User Heads Into a High-Crime Area
