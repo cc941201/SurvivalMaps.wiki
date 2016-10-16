@@ -15,6 +15,8 @@
 * Notifications When Entering High Crime Zone
 * Drop pin to select location.
 
+*For specific descriptions of features see Iteration 1
+
 ##GUI Sketches
 
 ####Crime Map
