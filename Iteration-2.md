@@ -79,7 +79,7 @@ No changes to the diagrams.
 1. App installs on phone
 
 
-**Pedestrian Views Map of Current Location **
+**Pedestrian Views Map of Current Location**
 
 1. Pedestrian opens downloaded app
 
@@ -88,7 +88,7 @@ No changes to the diagrams.
 1. The app's 'Map View' displays a crime map based on pedestrian's current location with nearby streets colored red, yellow, or green.
 
 
-**Pedestrian Views Map Near Current Location **
+**Pedestrian Views Map Near Current Location**
 
 1. Pedestrian opens downloaded app
 
@@ -101,7 +101,7 @@ No changes to the diagrams.
 1. App processes retrieved crime data records to generate street danger colors (red, yellow, or green)
 
 
-**Pedestrian Views Map Near Given Address or Location **
+**Pedestrian Views Map Near Given Address or Location**
 
 1. Pedestrian opens downloaded app
 
@@ -114,7 +114,7 @@ No changes to the diagrams.
 1. App displays map near that address and processes retrieved crime data records to generate street danger colors (red, yellow, or green) nearby
 
 
-**Pedestrian Views Map Near Unrecognizable Address **
+**Pedestrian Views Map Near Unrecognizable Address**
 
 1. Pedestrian opens downloaded app
 
@@ -198,6 +198,133 @@ No changes to the diagrams.
 
 1. Since app is not running in background, no notification will be pushed to the pedestrian, regardless of whether push notifications for the app are enabled or not. 
 
+**Pedestrian Views Safety Levels of a Route**
+
+1. In 'Map View', pedestrian types current address or starting location into the origination field or hits the current location to auto-populate current location 
+
+1. Pedestrian types destination address or ending location into the destination field
+
+1. Pedestrian slides the Quickest-Safest slider to indicate preference for safety of travel.
+
+1. App generates suggested route based on pedestrian's input of preference of safety, origination, destination and current time.
+
+1. App processes crime data records to generate street danger colors (red, yellow, or green) and identifies the safest route, and displays it, colored with danger levels 
+
+
+**Pedestrian Navigates from Location A to Location B**
+
+1. In 'Map View', pedestrian types current address or starting location into the origination field or hits the current location to auto-populate current location 
+
+1. Pedestrian types destination address or ending location into the destination field
+
+1. App processes crime data records to generate street danger colors (red, yellow, or green) and identifies the safest route, and displays it, colored with danger levels 
+
+1. Pedestrian slides the Quickest-Safest slider to indicate preference for safety of travel.
+
+1. App generates suggested route based on pedestrian's input of preference of safety, origination, destination and current time.
+
+1. Pedestrian selects 'Navigate Now' button
+
+1. App generates, displays, and narrates turn-by-turn instructions and sends them to screen based on pedestrian's current location on to route
+
+
+**Pedestrian Goes Off Navigation Path**
+
+1. In 'Map View', pedestrian types current address or starting location into the origination field or hits the current location to auto-populate current location 
+
+1. Pedestrian types destination address or ending location into the destination field
+
+1. App processes crime data records to generate street danger colors (red, yellow, or green) and identifies the safest route, and displays it, colored with danger levels 
+
+1. Pedestrian slides the Quickest-Safest slider to indicate preference for safety of travel.
+
+1. App generates suggested route based on pedestrian's input of preference of safety, origination, destination and current time.
+
+1. Pedestrian selects 'Navigate Now' button
+
+1. Pedestrian deviates from route
+
+1. App narrates "Rerouting" and recalculates a new route from deviated location, using the pedestrian's initial route preferences.
+
+
+**Pedestrian Modifies Safest vs. Quickest route**
+
+1. In 'Map View', pedestrian types current address or starting location into the origination field or hits the current location to auto-populate current location 
+
+1. Pedestrian types destination address or ending location into the destination field
+
+1. App processes crime data records to generate street danger colors (red, yellow, or green) and identifies the safest route, and displays it, colored with danger levels 
+
+1. Pedestrian slides the Quickest-Safest slider to indicate preference for safety of travel.
+
+1. App generates suggested route based on pedestrian's input of preference of safety, origination, destination and current time.
+
+1. Pedestrian selects 'Navigate Now' button
+
+1. App generates, displays, and narrates turn-by-turn instructions and sends them to screen based on pedestrian's current location on to route
+
+
+**Pedestrian Views Estimated Arrival Time**
+
+1. In 'Map View', pedestrian types current address or starting location into the origination field or hits the current location to auto-populate current location 
+
+1. Pedestrian types destination address or ending location into the destination field
+
+1. App processes crime data records to generate street danger colors (red, yellow, or green) and identifies the safest route, and displays it, colored with danger levels 
+
+1. Pedestrian slides the Quickest-Safest slider to indicate preference for safety of travel.
+
+1. App displays estimated arrival time in 'Navigation View'.
+
+1. App generates, displays, and narrates turn-by-turn instructions and sends them to screen based on pedestrian's current location on to route and updates arrival time accordingly
+
+
+**Pedestrian Ends Navigation Prematurely**
+
+1. In 'Map View', pedestrian types current address or starting location into the origination field or hits the current location to auto-populate current location 
+
+1. Pedestrian types destination address or ending location into the destination field
+
+1. App processes crime data records to generate street danger colors (red, yellow, or green) and identifies the safest route, and displays it, colored with danger levels 
+
+1. Pedestrian slides the Quickest-Safest slider to indicate preference for safety of travel.
+
+1. Pedestrian chooses to end navigation pre-maturely (before arriving at destination) by clicking the 'X' button
+
+1. After the X button is clicked, the app stops turn-by-turn navigation and exiting 'Navigation View' (turning off voice navigation) and automatically switches to map view.
+
+
+**Pedestrian Arrives at Destination**
+
+1. In 'Map View', pedestrian types current address or starting location into the origination field or hits the current location to auto-populate current location 
+
+1. Pedestrian types destination address or ending location into the destination field
+
+1. App processes crime data records to generate street danger colors (red, yellow, or green) and identifies the safest route, and displays it, colored with danger levels 
+
+1. Pedestrian slides the Quickest-Safest slider to indicate preference for safety of travel.
+
+1. App generates suggested route based on pedestrian's input of preference of safety, origination, destination and current time.
+
+1. Pedestrian selects 'Navigate Now' button
+
+1. App generates, displays, and narrates turn-by-turn instructions and sends them to screen based on pedestrian's current location on to route
+
+1. Pedestrian follows route and arrives to destination 
+
+1. Upon arrival app ends 'Navigation Mode' and immediately switches to 'Map View' and narrates, "Arrived at location". 
+
+
+
+**Pedestrian Lets App Run in Background**
+
+1. Pedestrian opens app
+
+1. If pedestrian feels unsafe and needs push notifications or needs to access other apps, pedestrian navigates to other apps by pressing the home buttom
+
+1. A blue bar on the home screen appears, indicating the app is running in the background (a native iOS feature, not of our app specifically)
+
+1. User knows the app is using her/his location in the background
 
 
 
