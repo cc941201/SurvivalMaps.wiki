@@ -31,13 +31,13 @@ Pedestrian inputs their current address or destination.
 
 ####Routing Services - Safe Option
 Pedestrian has the option to choose the safest route using the Safe-Quick slider. 
-The blue navigation button starts navigation in the Navigation View screen.
+The green start button starts navigation in the Navigation View screen.
 
 ![](https://github.com/jhu-oose/2016-group-4/blob/jeanaUISketches/oose_it1Safe%20Route.jpg)
 
 ####Routing Services - Quickest Option
 Pedestrian has the option to generate the quickest route. (Middle selection in the slider weighs both options evenly)
-The blue navigation button starts navigation in the Navigation View screen.
+The green start button starts navigation in the Navigation View screen.
 
 ![](https://github.com/jhu-oose/2016-group-4/blob/jeanaUISketches/oose_it1Quick%20Route.jpg)
 
