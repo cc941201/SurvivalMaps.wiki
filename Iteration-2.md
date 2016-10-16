@@ -1,4 +1,4 @@
-#Survival App
+#Survival Maps App
 
 ##Updated Feature List
 
@@ -66,28 +66,86 @@ Added specification of implementation:
 No changes to the diagrams.
 
 ##Use-cases
-Pedestrian Uses Navigation
 
-Pedestrian launches app and views map.
-App gets pedestrian's current location via GPS data, and projects it into the FROM field as the pedestrian's default choice of origination.
-Pedestrian can either use 'Current Location' option (described above) or enter in an address.
-Pedestrian enters destination address in the TO field.
-Pedestrian slides the Quickest-Safest slider to indicate preference for safety of travel.
-App generates suggested route based on pedestrian's input of preference of safety, origination, destination and current time.
-App displays 'Navigation View' after clicking blue navigation button which displays route and starts voice navigation.
-App displays estimated arrival time in 'Navigation View'.
-If pedestrian chooses to end navigation pre-maturely (before arriving at destination), the pedestrian can click the 'X' button, stopping turn-by-turn navigation and exiting 'Navigation View' (turning off voice navigation). The app then switches to the map view.
-If pedestrian deviates from the app's displayed route, the app will narrate "Rerouting" and the app will recalculate a new route from deviated location, using the pedestrian's initial route preferences.
-Upon arrival of the destination, app ends 'Navigation Mode' and immediately switches to 'Map View' and verbally states, "Arrived at location".
-Pedestrian Views Crime Map
+Pedestrian Downloads App
+0. Pedestrian visits iOS App Store to download app
+0. Pedestrian searches 'Survival Maps' in the iOS App Store and locates our app
+0. Pedestrian hits 'install button
+0. App installs on phone
 
-Pedestrian launches app which displays 'Map View' - a crime map based on pedestrian's current location with nearby streets colored red, yellow, or green.
-Pedestrian can change the origination address to view crime map of a different area or can move map with finger to see crime map in a different location.
-App processes retrieved crime data records to generate street danger colors (red, yellow, or green).
-Pedestrian Uses Dangerous Location Notification
+Pedestrian Views Map 
+0. Pedestrian opens downloaded app
+0. Pedestrian views map which auto-starts at current location, or last location if location services is disabled
 
-Pedestrian receives a push notification when entering a red or yellow colored street.
-If the pedestrian does not want push notifications, they can turn notifications off in the phone's iOS Settings.
+Pedestrian Opens Application 
+0. Pedestrian opens downloaded app
+0. Pedestrian views map which auto-starts at current location, or last location if location services is disabled
+0. The app's 'Map View' displays a crime map based on pedestrian's current location with nearby streets colored red, yellow, or green.
+0. Pedestrian moves screen around with fingers to view crime map of different areas
+0. App processes retrieved crime data records to generate street danger colors (red, yellow, or green).
+
+Pedestrian Zooms In/Out While Viewing Map
+0. Pedestrian opens downloaded app
+0. Pedestrian views map which auto-starts at current location, or last location if location services is disabled
+0. Pedestrian zooms in and out of screen with pinching motion with fingers to view more or less of the crime map on the screen
+0. As pedestrian navigates, app processes retrieved crime data records to generate street danger colors (red, yellow, or green).
+
+
+Pedestrian Turns On Notifications on First Usage
+0. Pedestrian opens newly downloaded app
+0. App displays a pop-up which asks the pedestrian to give it push notification access
+0. Pedestrian grants app push notification access 
+
+Pedestrian Turns On Notifications After First Usage
+0. Pedestrian navigates to 'Settings', then to 'Survival Maps' app
+0. Under 'Allow Survival Maps to Access' heading, pedestrian taps 'Notification' 
+0. Pedestrian turns on notification by clicking 'Allow Notifications' so that slider is green
+
+Pedestrian Turns Off Notifications on First Usage
+0. Pedestrian opens newly downloaded app
+0. App displays a pop-up which asks the pedestrian to give it push notification access
+0. Pedestrian selects "Cancel" on the pop-up to prevent push notifications 
+
+Pedestrian Turns Off Notifications After First Usage
+0. Pedestrian navigates to 'Settings', then to 'Survival Maps' app
+0. Under 'Allow Survival Maps to Access' heading, pedestrian taps 'Notification' 
+0. Pedestrian turns off notifications by clicking 'Allow Notifications', so that slider is greyed out
+
+Pedestrian Adjusts Notification Settings
+0. Pedestrian navigates to 'Settings', then to 'Survival Maps' app
+0. Under 'Allow Survival Maps to Access' heading, pedestrian taps 'Notification' 
+0. Pedestrian selects whether the notifications should appear as banners or alerts, as well as whether they should appear in the notification center and/or lock screen, and with or without sounds. 
+
+(To be completed)
+User Heads Into a High-Crime Area
+
+Pedestrian Views Area Near A Destination
+enters destination address in the TO field.
+
+Pedestrian Modifies Safest vs. Quickest route 
+0. Pedestrian slides the Quickest-Safest slider to indicate preference for safety of travel.
+0. App generates suggested route based on pedestrian's input of preference of safety, origination, destination and current time.
+
+Pedestrian Uses Navigation View
+0. App displays 'Navigation View' after clicking blue navigation button which displays route and starts voice navigation.
+
+User Goes Off Navigation Path
+0. If pedestrian deviates from the app's displayed route, the app will narrate "Rerouting" and the app will recalculate a new route from deviated location, using the pedestrian's initial route preferences.
+
+Pedestrian Views Estimated Arrival Time
+0. App displays estimated arrival time in 'Navigation View'.
+
+Pedestrian Ends Navigation Prematurely 
+0. If pedestrian chooses to end navigation pre-maturely (before arriving at destination), the pedestrian can click the 'X' button, stopping turn-by-turn navigation and exiting 'Navigation View' (turning off voice navigation). The app then switches to the map view.
+
+Pedestrian Arrives at Destination
+0. Upon arrival of the destination, app ends 'Navigation Mode' and immediately switches to 'Map View' and verbally states, "Arrived at location". 
+
+Pedestrian Lets App Run in Background
+0. Upon arrival of the destination, app ends 'Navigation Mode' and immediately switches to 'Map View' and verbally states, "Arrived at location". 
+
+Pedestrian Enters Dangerous Location
+0. Pedestrian receives a push notification when entering a red or yellow colored street. 
 
 ##Updated Domain Model
 
