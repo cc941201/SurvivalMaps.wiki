@@ -70,17 +70,6 @@ No changes to the diagrams.
 ##Use-cases
 
 
-**Pedestrian Downloads App**
-
-1. Pedestrian visits iOS App Store to download app
-
-1. Pedestrian searches 'Survival Maps' in the iOS App Store and locates our app
-
-1. Pedestrian hits 'install button
-
-1. App installs on phone
-
-
 **Pedestrian Views Map of Current Location**
 
 1. Pedestrian opens downloaded app
