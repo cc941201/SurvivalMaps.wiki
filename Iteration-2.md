@@ -60,7 +60,7 @@ Pedestrian will receive push notifications when entering a high crime zone while
 
 ##Architecture
 Added specification of implementation:
-* Spark of Java and MySQL on the server side.
+* SparkJava and MariaDB on the server side.
 * Swift on the client side.
 
 No changes to the diagrams.
