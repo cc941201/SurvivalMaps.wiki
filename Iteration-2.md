@@ -1,5 +1,4 @@
 #Survival Maps App
-[GUI Sketches](`##GUI Sketches`)
 
 ##Updated Feature List
 
@@ -16,7 +15,7 @@
 * Notifications When Entering High Crime Zone
 * Drop pin to select location.
 
-`##GUI Sketches`
+##GUI Sketches
 
 ####Crime Map
 Home page with bird's eye map view of color-coded streets based on crime rates at current time of day.
