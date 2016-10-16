@@ -348,16 +348,22 @@ How does the map get updated?
 
 One major point you seemed to have left out is how your maps are being updated with crime data. Are you going to give police access to your app to post data? (In which case, they're another actor) Are the administrators supposed to manage this? Is this crowdsourced? Are you scraping data? You should specify this up front, since the first three need use cases and UI for, while the last one you're going to need to describe how that process is going to work.
 
+The map pulls data from CrimeBaltimore every week and updates the database accordingly. No external parties will have access to directly change the data, as all of our data originates from the verified CrimeBaltimore database, which is managed by the administrators. As such, the app isn't crowdsourced and the data is taken directly from CrimeBaltimore.com
+
 (-2 points)
 
 Use cases should be broken up
 
 Your use cases are a little bulky, and they can be broken up more. They should be much more granular with some high-level behind-the-scenes technical details that need to happen, e.g. login process, user turns off push notifications, etc. You can definitely break up your main navigation use case into different cases for different situations, like "User launches navigation", "User goes off of path", "User heads into a high-crime area", etc. You might want to specify alternate paths for these as well.
 
+We updated the use cases (see above)
+
 (-8 points)
 
 No technology in your architecture
 
 You need to specify what frontend/backend/database/APIs/tools you're using in your architecture section! I wouldn't know it was iOS if you didn't mention it elsewhere or if your UIs weren't iOS. What map API are you using? Do you know that it can do everything that you want it to, including voice and being able to create custom routes? (I guess you're using MapQuest, since it's in your diagrams) This is very important.
+
+(We specified this -- see above)
 
 (-6 points)
