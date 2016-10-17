@@ -75,13 +75,26 @@ In the server, we first use a certain function unit to preprocess the data obtai
 
 ###Interaction Description
 
-####Interaction
+Here are the details of the API of back-end server. All of the body data should be in Protobuf format. 
 
+####Retrive Data Heat: iOS App → Server
+GET: http(s)://server/v1/avoidLinkIds?fromLat=38.987194&toLat=39.004611&fromLng=-76.945999&toLng=-76.875671
+Body (none)
+Success Response: 
+`{`
+  `"red": [39503765,39571806,39572844,39664759],`
+  `"yellow": [39303826,39330884,39370877,39484084,39530425,39643466,39643812,39646304,39651557,39659946,39667437]`
+`}`
+
+####Display Heated Data: iOS App → Server
+GET: http(s)://server/v1/heatmap?lat=39&lng=76&zoom=12
+Body (none)
+Success Response: transparent png overlay
+
+###Corrections of Iteration 1 issues
 Added specification of implementation:
 * SparkJava and MariaDB on the server side.
 * Swift on the client side.
-
-No changes to the diagrams.
 
 ##Use-cases
 
