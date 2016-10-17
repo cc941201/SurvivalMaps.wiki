@@ -190,7 +190,7 @@ Added specification of implementation:
 
 **Pedestrian Turns On Notifications After First Usage**
 
-1. Pedestrian navigates to 'Settings', then to 'Survival Maps' app
+1. Pedestrian navigates to 'Settings' in iOS (not our app), then to 'Survival Maps' app
 
 1. Under 'Allow Survival Maps to Access' heading, pedestrian taps 'Notification' 
 
