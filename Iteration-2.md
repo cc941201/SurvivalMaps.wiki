@@ -19,6 +19,11 @@
 
 ##GUI Sketches
 
+####Push Access
+On first time use, app displays a pop-up which asks the pedestrian to give it push notification access.
+
+![](https://github.com/jhu-oose/2016-group-4/blob/jeanaUISketches/oose_it2Push Access.jpg)
+
 ####Crime Map
 Home page with bird's eye map view of color-coded streets based on crime rates at current time of day.
 
