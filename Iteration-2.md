@@ -75,8 +75,10 @@ Pedestrian will receive push notifications when entering a high crime zone while
 
 ##Architecture
 
+###Component Diagram
+![](https://github.com/jhu-oose/2016-group-4/blob/vegito2002-patch-1/Screenshot%202016-10-17%2017.22.01.png?raw=true)
 ###Deployment Diagram
-
+![](https://github.com/jhu-oose/2016-group-4/blob/vegito2002-patch-1/Screenshot%202016-10-17%2017.15.12.png?raw=true)
 ###Overall Description
    As shown in the diagram, we allow the app on the iOS device of the user to have access to MapQuestMaps, communicating using Protobuf-Swift. The app also need to have access to all data on the server so that we can:
 * Make the navigation results more customized, especially more safely customized.
