@@ -69,7 +69,8 @@ Pedestrian will receive push notifications when entering a high crime zone while
 * Make the navigation results more customized, especially more safely customized.
 * Allow the user to view data in various intended representation forms, including heat map, etc.
 
-   In the server, we first use a certain function unit to preprocess the data obtained from our Crime Data Source. The prepared data would be accessible to every component within the server node, including Crime Data point, Block, Crime Map and Route. With these data processed, we will be able to fulfill the promised functionalities in the feature list, including heat map displaying, safe navigation etc. In general, the server retrieves data from the source, preprocess them, and provide access and support for the iOS app.
+
+In the server, we first use a certain function unit to preprocess the data obtained from our Crime Data Source. The prepared data would be accessible to every component within the server node, including Crime Data point, Block, Crime Map and Route. With these data processed, we will be able to fulfill the promised functionalities in the feature list, including heat map displaying, safe navigation etc. In general, the server retrieves data from the source, preprocess them, and provide access and support for the iOS app.
    The server will be built using the framework of SparkJava. The database part would be implemented using MariaDB. The communication between them would be in the format of Protobuf-Java.
 
 ####Interaction Description
