@@ -79,6 +79,7 @@ Here are the details of the API of back-end server. All of the body data should 
 
 ####Retrive Data Heat: iOS App → Server
 GET: http(s)://server/v1/avoidLinkIds?fromLat=38.987194&toLat=39.004611&fromLng=-76.945999&toLng=-76.875671
+
 Body (none)
 Success Response: 
 `{`
