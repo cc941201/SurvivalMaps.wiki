@@ -79,7 +79,7 @@ Here are the details of the API of back-end server. All of the body data should 
 
 ####Retrive Data Heat: iOS App → Server
 * GET: http(s)://server/v1/avoidLinkIds?fromLat=38.987194&toLat=39.004611&fromLng=-76.945999&toLng=-76.875671
-* Body (none)
+* Body: (none)
 * Success Response: 
 `{`
   `"red": [39503765,39571806,39572844,39664759],`
@@ -88,7 +88,7 @@ Here are the details of the API of back-end server. All of the body data should 
 
 ####Display Heated Data: iOS App → Server
 * GET: http(s)://server/v1/heatmap?lat=39&lng=76&zoom=12
-* Body (none)
+* Body: (none)
 * Success Response: transparent png overlay
 
 ###Corrections of Iteration 1 issues
