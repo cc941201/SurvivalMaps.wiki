@@ -79,26 +79,39 @@ In the server, we first use a certain function unit to preprocess the data obtai
 
 ###Interaction Description
 
-Here are the details of the API of back-end server. All of the body data should be in Protobuf format. 
+Here are the details of the API of back-end server. All of the body data between iOS app and server is in Protobuf format. 
 
-####Retrive Data Heat: iOS App → Server
-* GET: http(s)://server/v1/avoidLinkIds?fromLat=38.987194&toLat=39.004611&fromLng=-76.945999&toLng=-76.875671
-* Body: (none)
+####Retrive LinkIDs to Avoid: iOS App → Server
+* GET: `/v1/avoidLinkIds?fromLat=38.987194&toLat=39.004611&fromLng=-76.945999&toLng=-76.875671`
 * Success Response: 
 `{
   "red": [39503765,39571806,39572844,39664759],
   "yellow": [39303826,39330884,39370877,39484084,39530425,39643466,39643812,39646304,39651557,39659946,39667437]
 }`
 
-####Display Heated Data: iOS App → Server
-* GET: http(s)://server/v1/heatmap?lat=39&lng=76&zoom=12
-* Body: (none)
+####Display Heat Map: iOS App → Server
+* GET: `/v1/heatmap?lat=39&lng=76&zoom=12`
 * Success Response: transparent png overlay
+
+####Calculate Route: iOS App → MapQuest
+* GET: `http://www.mapquestapi.com/directions/v2/route?key=KEY&from=38.987194,-76.945999&to=39.004611,-76.875671&routeType=pedestrian&mustAvoidLinkIds=39503765,39571806&tryAvoidLinkIds=39303826`
+* Success Response: route detail and session ID
+
+####Get Route Shape: iOS App → MapQuest
+* GET: `http://www.mapquestapi.com/directions/v2/routeshape?key=KEY&sessionId=ID&fullShape=true`
+* Success Response: list of coordinates
+
+####Retrive LinkIDs to Avoid: Server → Database
+* `SELECT linkId, COUNT(linkId) AS count FROM crimes WHERE latitude >= :fromLat AND latitude <= :toLat AND longitude >= :fromLng AND longitude <= :toLng GROUP BY linkId`
+
+####Retrive LinkIDs for Coordinate: Preprocessing → MapQuest
+* GET: `http://www.mapquestapi.com/directions/v2/findlinkid?key=KEY&lat=LATITUDE&lng=LONGITUDE`
+* Success Response: link ID
 
 ###Corrections of Iteration 1 issues
 Added specification of implementation:
 * SparkJava and MariaDB on the server side.
-* Swift on the client side.
+* Swift on the iOS client side.
 
 ##Use-cases
 
