@@ -378,7 +378,17 @@ Added specification of implementation:
 
 
 ##Code documentation
-Generated from [jazzy](https://github.com/realm/jazzy) and JavaDoc from the source code into the `documentation` branch.
+Generated with [jazzy](https://github.com/realm/jazzy) and Javadoc from the source code into the `gh-pages` branch.
+
+* [App](https://jhu-oose.github.io/2016-group-4/jazzy/)
+* [Server](https://jhu-oose.github.io/2016-group-4/Javadoc/)
+
+##Prototyping
+Please follow the links for details and compiling instructions.
+
+* [App](https://github.com/jhu-oose/2016-group-4/tree/master/SurvivalApp)
+* [Server](https://github.com/jhu-oose/2016-group-4/tree/master/Server)
+* [Preprocessing](https://github.com/jhu-oose/2016-group-4/tree/master/CrimeDataProcessing)
 
 ##Iteration 1 Improvements
 
