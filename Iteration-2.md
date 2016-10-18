@@ -379,12 +379,9 @@ Added specification of implementation:
 
 
 ##Updated Domain Model
-
-##Class Diagram
-
+No changes.
 ##Code documentation
 Generated from [jazzy](https://github.com/realm/jazzy) and JavaDoc from the source code into the `documentation` branch.
-
 
 ##Resources
 
