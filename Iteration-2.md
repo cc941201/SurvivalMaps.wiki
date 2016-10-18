@@ -377,9 +377,6 @@ Added specification of implementation:
 1. User knows the app is using her/his location in the background
 
 
-
-##Updated Domain Model
-No changes.
 ##Code documentation
 Generated from [jazzy](https://github.com/realm/jazzy) and JavaDoc from the source code into the `documentation` branch.
 
