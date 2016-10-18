@@ -15,7 +15,7 @@
 * Notifications When Entering High Crime Zone
 * Drop pin to select location.
 
-*For specific descriptions of features see Iteration 1
+*For specific descriptions of features see **[https://github.com/jhu-oose/2016-group-4/wiki/Iteration-1](Iteration 1)**
 
 ##GUI Sketches
 
