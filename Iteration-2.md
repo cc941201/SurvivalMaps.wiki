@@ -383,12 +383,6 @@ No changes.
 ##Code documentation
 Generated from [jazzy](https://github.com/realm/jazzy) and JavaDoc from the source code into the `documentation` branch.
 
-##Resources
-
-##Updated Activity Diagram
-
-##Updated Actors
-
 ##Iteration 1 Improvements
 
 * How does the map get updated?
