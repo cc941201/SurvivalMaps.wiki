@@ -67,11 +67,11 @@ Pedestrian will receive push notifications when entering a high crime zone while
 
 ##Class Diagram
 
-###Front End UML Diagram
+###Swift Front End UML Diagram
 
 ![](https://github.com/jhu-oose/2016-group-4/blob/cnoellekb-frontend-UML-iteration2/Frontend%20UML%20Diagram.png)
 
-###Back End UML Diagram
+###Java Back End UML Diagram
 
 ![](https://github.com/jhu-oose/2016-group-4/blob/cnoellekb-frontend-UML-iteration2/Backend%20UML%20Diagram.png)
 
