@@ -13,6 +13,7 @@ We hope to accomplish the following portions for iterations 4-6 respectively
 * Setup consensus Github workflow practices 
 * Render crime map based on algorithm
 * Generate routes based on safest, middle, and quickest route
+* Finish setting up endpoints
 
 ####Iteration 5
 * Setup and allow use of navigation frontend and backend
