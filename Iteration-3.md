@@ -7,7 +7,6 @@ In this iteration, on the backend side, the backend sets up server, creates data
 We hope to accomplish the following portions for iterations 4-6 respectively
 ####For iteration 4
 * Ensure full test coverage, including compatibility for phone and server
-* Build compatibility for phone and server
 * Set up fully functional Travis test harness
 * Decide building process and deploying method, setup clean build method
 * Hash out details of algorithm and pull in data into algorithm
