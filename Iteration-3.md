@@ -12,7 +12,7 @@ We hope to accomplish the following portions for iterations 4-6 respectively
 * Decide building process and deploying method, setup clean build method
 * Hash out details of algorithm and pull in data into algorithm
 * Setup consensus Github workflow practices 
-* Generate render crime map based on algorithm
+* Render crime map based on algorithm
 * Generate routes based on safest, middle, and quickest route
 
 ####Iteration 5
