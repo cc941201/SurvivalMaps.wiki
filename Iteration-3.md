@@ -1,6 +1,6 @@
 ###Summary of Progress 
 
-In this iteration, on the backend side, the backend sets up server, creates database, pulls linkIDs from the database, and sets up an endpoint that allows the front end to get the linkIDs we want to avoid (crime spots). For these elements, we have corresponding tests. Additionally, we have built the routing services portion, allowing a user to enter 2 locations and determine the default route. On the front end side, we have _________________ . Lastly, we've added full build automation. 
+In this iteration, on the backend side, the backend sets up server, creates database, pulls linkIDs from the database, and sets up an endpoint that allows the front end to get the linkIDs we want to avoid (crime spots). For these elements, we have corresponding tests. Additionally, we have built the routing services portion, allowing a user to enter 2 locations and determine the default route. On the front end side, we have allowed the user to view the map and route after inputting data in. Lastly, we've added full build automation. 
 
 ###Iteration Plan 
 
