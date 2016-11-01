@@ -2,7 +2,7 @@
 
 In this iteration, on the backend side, the backend sets up server, creates database, pulls linkIDs from the database, and sets up an endpoint that allows the front end to get the linkIDs we want to avoid (crime spots). For these elements, we have corresponding tests. Additionally, we have built the routing services portion, allowing a user to enter 2 locations and determine the default route. On the front end side, we have allowed the user to view the map and route after inputting data in, and we added preliminary integration test with our server. Lastly, we've added full build and test automation, and succeeded in running it on Travis-CI.
 
-Note: We have commented out two of the backend tests (testAvoidGetLinkIds() and testSetupEndpoints()) as we are still debugging those methods.
+Note: We have commented out two of the backend tests (testAvoidGetLinkIds() and testSetupEndpoints()) to avoid build failure in Travis-CI as we are still debugging those methods.
 
 ##Changes to Iteration 2
 ###Interaction Description
