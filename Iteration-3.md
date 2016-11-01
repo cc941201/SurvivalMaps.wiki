@@ -1,6 +1,6 @@
 ##Summary of Progress
 
-In this iteration, on the backend side, the backend sets up server, creates database, pulls linkIDs from the database, and sets up an endpoint that allows the front end to get the linkIDs we want to avoid (crime spots). For these elements, we have corresponding tests. Additionally, we have built the routing services portion, allowing a user to enter 2 locations and determine the default route. On the front end side, we have allowed the user to view the map and route after inputting data in, and we added preliminary integration test with our server. Lastly, we've added full build automation, and succeeded running it on Travis-CI.
+In this iteration, on the backend side, the backend sets up server, creates database, pulls linkIDs from the database, and sets up an endpoint that allows the front end to get the linkIDs we want to avoid (crime spots). For these elements, we have corresponding tests. Additionally, we have built the routing services portion, allowing a user to enter 2 locations and determine the default route. On the front end side, we have allowed the user to view the map and route after inputting data in, and we added preliminary integration test with our server. Lastly, we've added full build and test automation, and succeeded in running it on Travis-CI.
 
 ##Changes to Iteration 2
 ###Interaction Description
@@ -50,6 +50,13 @@ In this iteration, on the backend side, the backend sets up server, creates data
     * `type: <String>` crime type
 * Failure:
   * `404` (Unsupported location)
+
+###Rationale for Light Server
+As noted in the evaluation, our server side is very light. This is actually our intended design. We don't want to do too much work when user queries, instead we use [a script](../../blob/master/CrimeDataProcessing/CrimeDataProcessing/main.swift) to preprocess as much as possible ahead of time. 
+
+Another constraint comes from MapQuest API which doesn't give us any topological information of maps. We have to basically query linkId through geolocations and feed those linkIds back to their directions API. LinkIds are opaque identifiers [that can't even give us the its shape](https://developer.mapquest.com/forum/coordinates-start-and-end-point-link-id) (related issue [#3](../../issues/3)). Our workaround is to retrieve all crime data points in the rectangular region (expanded a little), find their prerecorded linkIds, categorize those ids, and return them to our iOS app. The assumption is that most routes between two points can be found in the rectangular area between them.
+
+We briefly considered wrapping all MapQuest API calls through our server, but it seems slow and unnecessary. Therefore, the current server design remains extremely simple.
 
 ##Iteration Plan
 
