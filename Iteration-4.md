@@ -1,11 +1,7 @@
 ##Summary of Progress
 
-In this iteration, we focused on implementing a basic version of the algorithm to determine safest, middle, and quickest routes. We have allowed the user to view the map overlayed with crime data, color-coded as a heat map. Weh have Travis-CI integration with a build occurring on the JHU server. In addition, we changed the 
+In this iteration, we focused on implementing a basic version of the algorithm to determine safest, middle, and quickest routes. We have allowed the user to view the map overlayed with crime data, color-coded as a heat map. Weh have Travis-CI integration with a build occurring on the JHU server. In addition, we changed the map display API to use the iOS based mapping as this allows for a png image overlay, while MapQuest did not. 
 
-
-
-
-##Iteration Plan
 
 We hope to accomplish the following portions for iterations 5-6 respectively:
 
