@@ -22,65 +22,65 @@
 ####Push Access
 On first time use, app displays a pop-up which asks the pedestrian to give it push notification access.
 
-![](https://github.com/jhu-oose/2016-group-4/blob/jeanaUISketches/oose_it2Push Access.jpg)
+![](https://jhu-oose.github.io/2016-group-4/wiki/oose_it2Push Access.jpg)
 
 ####Crime Map
 Home page with bird's eye map view of color-coded streets based on crime rates at current time of day.
 
 Clicking the text fields leads to Enter Location screen.
 
-![](https://github.com/jhu-oose/2016-group-4/blob/jeanaUISketches/oose_it1Crime%20Map.jpg) 
+![](https://jhu-oose.github.io/2016-group-4/wiki/oose_it1Crime%20Map.jpg) 
 
 ####Enter Location
 Pedestrian inputs their current address or destination.
 
-![](https://github.com/jhu-oose/2016-group-4/blob/jeanaUISketches/oose_it1Choose%20Location.jpg)
+![](https://jhu-oose.github.io/2016-group-4/wiki/oose_it1Choose%20Location.jpg)
 
 ####Routing Services - Safe Option
 Pedestrian has the option to choose the safest route using the Safe-Quick slider. 
 The green start button starts navigation in the Navigation View screen.
 
-![](https://github.com/jhu-oose/2016-group-4/blob/jeanaUISketches/oose_it1Safe%20Route.jpg)
+![](https://jhu-oose.github.io/2016-group-4/wiki/oose_it1Safe%20Route.jpg)
 
 ####Routing Services - Quickest Option
 Pedestrian has the option to generate the quickest route. (Middle selection in the slider weighs both options evenly)
 The green start button starts navigation in the Navigation View screen.
 
-![](https://github.com/jhu-oose/2016-group-4/blob/jeanaUISketches/oose_it1Quick%20Route.jpg)
+![](https://jhu-oose.github.io/2016-group-4/wiki/oose_it1Quick%20Route.jpg)
 
 ####Navigation View
 Map view zooms into current street during navigation. 
 Pedestrian has the option to turn the voice navigation on or off by pressing the 'mute' button in the bottom right. 
 Pedestrian has the option to terminate navigation prematurely by pressing the X button on the bottom left and return to the Crime Map screen.
 
-![](https://github.com/jhu-oose/2016-group-4/blob/jeanaUISketches/oose_it1Navigation.jpg)
+![](https://jhu-oose.github.io/2016-group-4/wiki/oose_it1Navigation.jpg)
 
 ####Push Notifications
 Pedestrian will get a push notification when entering a high crime zone.
 
-![](https://github.com/jhu-oose/2016-group-4/blob/jeanaUISketches/oose_it1Push%20Notification%20Navigation.jpg)
+![](https://jhu-oose.github.io/2016-group-4/wiki/oose_it1Push%20Notification%20Navigation.jpg)
 
 ####Background Push Notifications
 Pedestrian will receive push notifications when entering a high crime zone while the app is running in the background.
 
-![](https://github.com/jhu-oose/2016-group-4/blob/jeanaUISketches/oose_it1Push%20Notification%20Lock%20Screen.jpg)
+![](https://jhu-oose.github.io/2016-group-4/wiki/oose_it1Push%20Notification%20Lock%20Screen.jpg)
 
 ##Class Diagram
 
 ###Swift Front End UML Diagram
 
-![](https://github.com/jhu-oose/2016-group-4/blob/cnoellekb-frontend-UML-iteration2/Frontend%20UML%20Diagram.png)
+![](https://jhu-oose.github.io/2016-group-4/wiki/Frontend%20UML%20Diagram.png)
 
 ###Java Back End UML Diagram
 
-![](https://github.com/jhu-oose/2016-group-4/blob/cnoellekb-frontend-UML-iteration2/Backend%20UML%20Diagram.png)
+![](https://jhu-oose.github.io/2016-group-4/wiki/Backend%20UML%20Diagram.png)
 
 ##Architecture
 
 ###Component Diagram
-![](https://github.com/jhu-oose/2016-group-4/blob/vegito2002-patch-1/Screenshot%202016-10-17%2017.22.01.png?raw=true)
+![](https://jhu-oose.github.io/2016-group-4/wiki/Screenshot%202016-10-17%2017.22.01.png?raw=true)
 ###Deployment Diagram
-![](https://github.com/jhu-oose/2016-group-4/blob/vegito2002-patch-1/Screenshot%202016-10-17%2017.15.12.png?raw=true)
+![](https://jhu-oose.github.io/2016-group-4/wiki/Screenshot%202016-10-17%2017.15.12.png?raw=true)
 ###Overall Description
    As shown in the diagram, we allow the app on the iOS device of the user to have access to MapQuestMaps, communicating using Protobuf-Swift. The app also need to have access to all data on the server so that we can:
 * Make the navigation results more customized, especially more safely customized.
