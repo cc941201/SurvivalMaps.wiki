@@ -2,7 +2,7 @@
 
 In this iteration, we focused on improving our basic algorithm to generate safest, middle, and quickest routes. We now take into consideration the severity of the crime as well as population data. The map adjusts to the time of navigation, altering the algorithm accordingly. Navigation is now incorporated into the app. Testing has been fixed to no longer rely on third-party factors. We have also refactored the code (see below).
 
-We looked further into doing map backend processing and walked through some implementations of doing this, talking through the design of what this might look like (e.g. representing it as a graph and using some sort of graph search algorithm to do a path planning). That being said, we're still having trouble 
+We looked further into doing map backend processing and walked through some implementations of doing this, talking through the design of what this might look like (e.g. representing it as a graph and using some sort of graph search algorithm to do a path planning). That being said, we're still having trouble getting the intersections themselves (vertices), which would be the nodes of the graph. If there's a way to work around that, it's totally a possibility. 
 
 ###Refactorings
 * Created a MapQuestHandler class for all calls to the MapQuest API to follow the single responsibility principle (SRP). 
