@@ -7,7 +7,7 @@ We looked further into doing map backend processing and walked through some impl
 ###Refactorings
 * Created a MapQuestHandler class for all calls to the MapQuest API to follow the single responsibility principle (SRP). 
 
-* We noticed that the code had the 'God class' smell where much of the work was done in SurvivalService, with other classes, like Crime, holding data (God Class Principle). 
+* We noticed that the code had the 'God class' smell where much of the work was done in SurvivalService, with other classes, like Crime, holding data (God Class Principle). To fix this, we moved a number of the methods to other classes, to make the balance of work more equal. 
 
 * We also noticed we had some classes which had duplicated code or code which we really didn't need any more (e.g. Crime and CrimePoint). We went ahead and deleted this duplicate code (Don't Repeat Yourself)
 
