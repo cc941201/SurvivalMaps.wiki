@@ -3,4 +3,4 @@
 ###[Iteration 3](https://github.com/jhu-oose/2016-group-4/wiki/Iteration-3)
 ###[Iteration 4](https://github.com/jhu-oose/2016-group-4/wiki/Iteration-4)
 ###[Iteration 5](https://github.com/jhu-oose/2016-group-4/wiki/Iteration-5)
-###Iteration 6 - coming soon!
+###[Iteration 6](https://github.com/jhu-oose/2016-group-4/wiki/Iteration-6)
