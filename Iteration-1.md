@@ -145,9 +145,9 @@ Pedestrian will receive push notifications when entering a high crime zone while
 * Swift on the client side.
 
 ###Component Diagram
-![](https://d0g.cc/SurvivalMaps/wiki/Screenshot%202016-10-02%2022.53.24.png?raw=true)
+![](https://d0g.cc/SurvivalMaps/wiki/Screenshot%202016-10-02%2022.53.24.png)
 ###Deployment Diagram
-![](https://d0g.cc/SurvivalMaps/wiki/Screenshot%202016-10-02%2022.24.23.png?raw=true)
+![](https://d0g.cc/SurvivalMaps/wiki/Screenshot%202016-10-02%2022.24.23.png)
 
 ##Miscellaneous Notes
 Our prototype app name is 'Survival'. We give credit to Scott Smith for the idea.
