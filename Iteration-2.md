@@ -94,7 +94,7 @@ In the server, we first use a certain function unit to preprocess the data obtai
 
 Here are the details of the API of back-end server. All of the body data between iOS app and server is in Protobuf format. 
 
-#### Retrive LinkIDs to Avoid: iOS App → Server
+#### Retrieve LinkIDs to Avoid: iOS App → Server
 * GET: `/v1/avoidLinkIds?fromLat=38.987194&toLat=39.004611&fromLng=-76.945999&toLng=-76.875671`
 * Success Response: 
 `{
@@ -114,7 +114,7 @@ Here are the details of the API of back-end server. All of the body data between
 * GET: `http://www.mapquestapi.com/directions/v2/routeshape?key=KEY&sessionId=ID&fullShape=true`
 * Success Response: list of coordinates
 
-#### Retrive LinkIDs to Avoid: Server → Database
+#### Retrieve LinkIDs to Avoid: Server → Database
 * `SELECT linkId, COUNT(linkId) AS count FROM crimes WHERE latitude >= :fromLat AND latitude <= :toLat AND longitude >= :fromLng AND longitude <= :toLng GROUP BY linkId`
 
 #### Retrieve LinkIDs for Coordinate: Preprocessing → MapQuest
