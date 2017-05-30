@@ -1,8 +1,8 @@
-#Survival Maps App
+# Survival Maps App
 
-##Updated Feature List
+## Updated Feature List
 
-####Key Features
+#### Key Features
 * Crime Map
 * Routing Services
 * Voice Navigation
@@ -10,78 +10,78 @@
 * Fuzzy user input and app provide candidate locations
 * Safest vs. Quickest Route
 
-####Extended Features
+#### Extended Features
 * Map Adjusts to Time of Navigation
 * Notifications When Entering High Crime Zone
 * Drop pin to select location.
 
-*For specific descriptions of features see [Iteration 1](https://github.com/cc941201/SurvivalMaps/wiki/Iteration-1).
+*For specific descriptions of features see [Iteration 1](https://github.com/cc941201/SurvivalMaps/wiki/Iteration-1)*
 
-##GUI Sketches
+## GUI Sketches
 
-####Push Access
+#### Push Access
 On first time use, app displays a pop-up which asks the pedestrian to give it push notification access.
 
 ![](https://d0g.cc/SurvivalMaps/wiki/oose_it2Push Access.jpg)
 
-####Crime Map
+#### Crime Map
 Home page with bird's eye map view of color-coded streets based on crime rates at current time of day.
 
 Clicking the text fields leads to Enter Location screen.
 
 ![](https://d0g.cc/SurvivalMaps/wiki/oose_it1Crime%20Map.jpg) 
 
-####Enter Location
+#### Enter Location
 Pedestrian inputs their current address or destination.
 
 ![](https://d0g.cc/SurvivalMaps/wiki/oose_it1Choose%20Location.jpg)
 
-####Routing Services - Safe Option
+#### Routing Services - Safe Option
 Pedestrian has the option to choose the safest route using the Safe-Quick slider. 
 The green start button starts navigation in the Navigation View screen.
 
 ![](https://d0g.cc/SurvivalMaps/wiki/oose_it1Safe%20Route.jpg)
 
-####Routing Services - Quickest Option
+#### Routing Services - Quickest Option
 Pedestrian has the option to generate the quickest route. (Middle selection in the slider weighs both options evenly)
 The green start button starts navigation in the Navigation View screen.
 
 ![](https://d0g.cc/SurvivalMaps/wiki/oose_it1Quick%20Route.jpg)
 
-####Navigation View
+#### Navigation View
 Map view zooms into current street during navigation. 
 Pedestrian has the option to turn the voice navigation on or off by pressing the 'mute' button in the bottom right. 
 Pedestrian has the option to terminate navigation prematurely by pressing the X button on the bottom left and return to the Crime Map screen.
 
 ![](https://d0g.cc/SurvivalMaps/wiki/oose_it1Navigation.jpg)
 
-####Push Notifications
+#### Push Notifications
 Pedestrian will get a push notification when entering a high crime zone.
 
 ![](https://d0g.cc/SurvivalMaps/wiki/oose_it1Push%20Notification%20Navigation.jpg)
 
-####Background Push Notifications
+#### Background Push Notifications
 Pedestrian will receive push notifications when entering a high crime zone while the app is running in the background.
 
 ![](https://d0g.cc/SurvivalMaps/wiki/oose_it1Push%20Notification%20Lock%20Screen.jpg)
 
-##Class Diagram
+## Class Diagram
 
-###Swift Front End UML Diagram
+### Swift Front End UML Diagram
 
 ![](https://d0g.cc/SurvivalMaps/wiki/Frontend%20UML%20Diagram.png)
 
-###Java Back End UML Diagram
+### Java Back End UML Diagram
 
 ![](https://d0g.cc/SurvivalMaps/wiki/Backend%20UML%20Diagram.png)
 
-##Architecture
+## Architecture
 
-###Component Diagram
+### Component Diagram
 ![](https://d0g.cc/SurvivalMaps/wiki/Screenshot%202016-10-17%2017.22.01.png)
-###Deployment Diagram
+### Deployment Diagram
 ![](https://d0g.cc/SurvivalMaps/wiki/Screenshot%202016-10-17%2017.15.12.png)
-###Overall Description
+### Overall Description
    As shown in the diagram, we allow the app on the iOS device of the user to have access to MapQuestMaps, communicating using Protobuf-Swift. The app also need to have access to all data on the server so that we can:
 * Make the navigation results more customized, especially more safely customized.
 * Allow the user to view data in various intended representation forms, including heat map, etc.
@@ -90,11 +90,11 @@ Pedestrian will receive push notifications when entering a high crime zone while
 In the server, we first use a certain function unit to preprocess the data obtained from our Crime Data Source. The prepared data would be accessible to every component within the server node, including Crime Data point, Block, Crime Map and Route. With these data processed, we will be able to fulfill the promised functionalities in the feature list, including heat map displaying, safe navigation etc. In general, the server retrieves data from the source, preprocess them, and provide access and support for the iOS app.
    The server will be built using the framework of SparkJava. The database part would be implemented using MariaDB. The communication between them would be in the format of Protobuf-Java.
 
-###Interaction Description
+### Interaction Description
 
 Here are the details of the API of back-end server. All of the body data between iOS app and server is in Protobuf format. 
 
-####Retrive LinkIDs to Avoid: iOS App → Server
+#### Retrive LinkIDs to Avoid: iOS App → Server
 * GET: `/v1/avoidLinkIds?fromLat=38.987194&toLat=39.004611&fromLng=-76.945999&toLng=-76.875671`
 * Success Response: 
 `{
@@ -102,31 +102,31 @@ Here are the details of the API of back-end server. All of the body data between
   "yellow": [39303826,39330884,39370877,39484084,39530425,39643466,39643812,39646304,39651557,39659946,39667437]
 }`
 
-####Display Heat Map: iOS App → Server
+#### Display Heat Map: iOS App → Server
 * GET: `/v1/heatmap?lat=39&lng=76&zoom=12`
 * Success Response: transparent png overlay
 
-####Calculate Route: iOS App → MapQuest
+#### Calculate Route: iOS App → MapQuest
 * GET: `http://www.mapquestapi.com/directions/v2/route?key=KEY&from=38.987194,-76.945999&to=39.004611,-76.875671&routeType=pedestrian&mustAvoidLinkIds=39503765,39571806&tryAvoidLinkIds=39303826`
 * Success Response: route detail and session ID
 
-####Get Route Shape: iOS App → MapQuest
+#### Get Route Shape: iOS App → MapQuest
 * GET: `http://www.mapquestapi.com/directions/v2/routeshape?key=KEY&sessionId=ID&fullShape=true`
 * Success Response: list of coordinates
 
-####Retrive LinkIDs to Avoid: Server → Database
+#### Retrive LinkIDs to Avoid: Server → Database
 * `SELECT linkId, COUNT(linkId) AS count FROM crimes WHERE latitude >= :fromLat AND latitude <= :toLat AND longitude >= :fromLng AND longitude <= :toLng GROUP BY linkId`
 
-####Retrive LinkIDs for Coordinate: Preprocessing → MapQuest
+#### Retrieve LinkIDs for Coordinate: Preprocessing → MapQuest
 * GET: `http://www.mapquestapi.com/directions/v2/findlinkid?key=KEY&lat=LATITUDE&lng=LONGITUDE`
 * Success Response: link ID
 
-###Corrections of Iteration 1 issues
+### Corrections of Iteration 1 issues
 Added specification of implementation:
 * SparkJava and MariaDB on the server side.
 * Swift on the iOS client side.
 
-##Use-cases
+## Use-cases
 
 
 **Pedestrian Views Map of Current Location**
@@ -377,20 +377,20 @@ Added specification of implementation:
 1. User knows the app is using her/his location in the background
 
 
-##Code documentation
+## Code documentation
 Generated with [jazzy](https://github.com/realm/jazzy) and Javadoc from the source code into the `gh-pages` branch.
 
 * [App](https://d0g.cc/SurvivalMaps/jazzy/)
 * [Server](https://d0g.cc/SurvivalMaps/Javadoc/)
 
-##Prototyping
+## Prototyping
 Please follow the links for details and compiling instructions.
 
 * [App](https://github.com/cc941201/SurvivalMaps/tree/master/SurvivalApp)
 * [Server](https://github.com/cc941201/SurvivalMaps/tree/master/Server)
 * [Preprocessing](https://github.com/cc941201/SurvivalMaps/tree/master/CrimeDataProcessing)
 
-##Iteration 1 Improvements
+## Iteration 1 Improvements
 
 * How does the map get updated?
 
