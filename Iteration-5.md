@@ -4,7 +4,7 @@ In this iteration, we focused on improving our basic algorithm to generate safes
 
 We looked further into doing map backend processing and walked through some implementations of doing this, talking through the design of what this might look like (e.g. representing it as a graph and using some sort of graph search algorithm to do a path planning). That being said, we're still having trouble getting the intersections themselves (vertices), which would be the nodes of the graph. If there's a way to work around that, it's totally a possibility. 
 
-### Refactorings
+### Refactoring
 * Created a MapQuestHandler class for all calls to the MapQuest API to follow the single responsibility principle (SRP). 
 
 * We noticed that the code had the 'God class' smell where much of the work was done in SurvivalService, with other classes, like Crime, holding data (God Class Principle). To fix this, we moved a number of the methods to other classes, to make the balance of work more equal. 
